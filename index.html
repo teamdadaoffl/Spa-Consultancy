@@ -1,0 +1,470 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <!-- Security policy: only files from this site may load. Matching HTTP headers are in _headers, .htaccess and vercel.json -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0a1c18">
+  <!-- Stops iPhones turning numbers and addresses into tappable links: only Book Appointment should lead out -->
+  <meta name="format-detection" content="telephone=no, address=no, email=no, date=no">
+  <title>Your Spa Name | Premium Spa in [Area], [City]</title>
+  <meta name="description" content="Private Hammam, hydrotherapy and massage suites in [Area], [City]. Book an appointment by phone or WhatsApp.">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <link rel="stylesheet" href="css/styles.css">
+  <script src="js/config.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body>
+
+  <svg class="sprite" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="i-phone" viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></symbol>
+    <symbol id="i-chat" viewBox="0 0 24 24"><path d="M3 21l1.7-5A8.5 8.5 0 1 1 8 19.3L3 21z"/><path d="M9 10.5h6M9 13.5h4"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></symbol>
+    <symbol id="i-pin" viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24"><path d="M12 3l2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9z"/></symbol>
+    <symbol id="i-lotus" viewBox="0 0 24 24"><path d="M12 5c2.5 2.5 3.5 5 3.5 7.5S14 17 12 18c-2-1-3.5-3-3.5-5.5S9.500 7.500 12 5z"/><path d="M3 11c3 0 6 2 9 7 3-5 6-7 9-7 0 5-4 8-9 8s-9-3-9-8z"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></symbol>
+    <symbol id="i-prev" viewBox="0 0 24 24"><path d="M19 12H5m6-6l-6 6 6 6"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 12h14m-6-6l6 6-6 6"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18"/></symbol>
+  </svg>
+
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header" data-header>
+    <div class="container header-inner">
+      <a class="brand" href="#top">
+        <!-- LOGO PLACEHOLDER: replace with <img src="assets/img/logo.svg" alt="Your Spa Name"> -->
+        <span class="brand-mark"><svg class="icon"><use href="#i-lotus"/></svg></span>
+        <span class="brand-name">Your Spa Name</span>
+      </a>
+
+      <nav class="site-nav" id="site-nav" aria-label="Main">
+        <a href="#therapies">Therapies</a>
+        <a href="#rituals">Rituals</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#reviews">Reviews</a>
+        <a href="#visit">Visit</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <button type="button" class="btn btn-accent header-book" data-book>Book Appointment</button>
+
+      <button type="button" class="menu-toggle" data-menu-toggle aria-expanded="false" aria-controls="site-nav">
+        <span class="menu-bars" aria-hidden="true"></span>
+        <span class="visually-hidden">Menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+
+    <!-- ============ HERO ============ -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="status"><span class="status-dot" data-status-dot></span><span data-open-status>Open daily</span></p>
+          <h1>Unhurried rituals, <span class="accent">quietly perfected.</span></h1>
+          <p class="lead">Private Hammam, hydrotherapy and massage suites in [Area], [City]. Step out of the day and stay a while.</p>
+          <div class="hero-actions">
+            <button type="button" class="btn btn-accent btn-lg" data-book>Book Appointment <svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
+            <p class="hero-note">By phone or WhatsApp.<br>No forms to fill.</p>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>–.–</strong><span>Guest rating</span></li>
+            <li><strong>4</strong><span>Signature rituals</span></li>
+            <li><strong>90–120</strong><span>Minute journeys</span></li>
+          </ul>
+        </div>
+
+        <div class="hero-art">
+          <!-- IMAGE PLACEHOLDER: replace the .ph block with <img src="assets/img/hero.jpg" alt="..."> -->
+          <div class="arch arch-hero">
+            <div class="ph tx-sunset"><span>Hero photo</span><small>1200 × 1500</small></div>
+          </div>
+          <div class="float-card">
+            <span>Therapies from</span>
+            <strong>₹ —</strong>
+            <em>Private suites</em>
+          </div>
+        </div>
+      </div>
+      <div class="water" aria-hidden="true"></div>
+    </section>
+
+    <!-- ============ MOVING BAND (decorative; the list is repeated for a seamless loop) ============ -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee-track"><span>Hammam</span><span>Jacuzzi</span><span>Massage</span><span>Body polish</span><span>Steam</span><span>Couples</span><span>World therapies</span><span>Hammam</span><span>Jacuzzi</span><span>Massage</span><span>Body polish</span><span>Steam</span><span>Couples</span><span>World therapies</span></div>
+    </div>
+
+    <!-- ============ THERAPIES ============ -->
+    <section class="section" id="therapies">
+      <div class="container">
+        <header class="section-head center" data-reveal>
+          <p class="eyebrow">The menu</p>
+          <h2>Choose your therapy</h2>
+          <p>Each therapy can be booked on its own. Prices start from ₹ [amount].</p>
+        </header>
+
+        <ul class="therapy-grid">
+          <li class="therapy" data-reveal>
+            <div class="arch arch-card"><div class="ph tx-flute"><span>Hammam</span><small>800 × 1000</small></div></div>
+            <h3>Hammam Ritual</h3>
+            <p>Warm marble, rich foam and a thorough cleanse.</p>
+            <p class="price">From ₹ —</p>
+            <button type="button" class="link-btn" data-book="Hammam Ritual">Book Appointment</button>
+          </li>
+          <li class="therapy" data-reveal>
+            <div class="arch arch-card"><div class="ph tx-ripple"><span>Hydrotherapy</span><small>800 × 1000</small></div></div>
+            <h3>Hydrotherapy Jacuzzi</h3>
+            <p>A private tub to loosen tired muscles.</p>
+            <p class="price">From ₹ —</p>
+            <button type="button" class="link-btn" data-book="Hydrotherapy Jacuzzi">Book Appointment</button>
+          </li>
+          <li class="therapy" data-reveal>
+            <div class="arch arch-card"><div class="ph tx-grain"><span>Massage</span><small>800 × 1000</small></div></div>
+            <h3>Signature Massage</h3>
+            <p>Full-body work at the pressure you prefer.</p>
+            <p class="price">From ₹ —</p>
+            <button type="button" class="link-btn" data-book="Signature Massage">Book Appointment</button>
+          </li>
+          <li class="therapy" data-reveal>
+            <div class="arch arch-card"><div class="ph tx-speckle"><span>Body polish</span><small>800 × 1000</small></div></div>
+            <h3>Body Polish</h3>
+            <p>Gentle exfoliation for soft, fresh skin.</p>
+            <p class="price">From ₹ —</p>
+            <button type="button" class="link-btn" data-book="Body Polish">Book Appointment</button>
+          </li>
+          <li class="therapy" data-reveal>
+            <div class="arch arch-card"><div class="ph tx-cloud"><span>Steam</span><small>800 × 1000</small></div></div>
+            <h3>Steam Room</h3>
+            <p>Quiet, enveloping heat before or after.</p>
+            <p class="price">From ₹ —</p>
+            <button type="button" class="link-btn" data-book="Steam Room">Book Appointment</button>
+          </li>
+          <li class="therapy" data-reveal>
+            <div class="arch arch-card"><div class="ph tx-orbs"><span>Couples</span><small>800 × 1000</small></div></div>
+            <h3>Couples Retreat</h3>
+            <p>One suite, two tables, shared stillness.</p>
+            <p class="price">Price on request</p>
+            <button type="button" class="link-btn" data-book="Couples Retreat">Book Appointment</button>
+          </li>
+          <li class="therapy" data-reveal>
+            <div class="arch arch-card"><div class="ph tx-dunes"><span>World therapies</span><small>800 × 1000</small></div></div>
+            <h3>World Therapies</h3>
+            <p>Techniques drawn from around the globe.</p>
+            <p class="price">Price on request</p>
+            <button type="button" class="link-btn" data-book="World Therapies">Book Appointment</button>
+          </li>
+          <li class="therapy therapy-help" data-reveal>
+            <div class="arch help-card">
+              <svg class="icon icon-lg"><use href="#i-lotus"/></svg>
+              <h3>Not sure where to begin?</h3>
+              <p>Tell us how you want to feel and we will suggest a therapy.</p>
+              <button type="button" class="btn btn-accent" data-book="advice on choosing a therapy">Book Appointment</button>
+            </div>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ============ SIGNATURE RITUALS ============ -->
+    <section class="section section-dark" id="rituals">
+      <div class="container">
+        <header class="section-head center" data-reveal>
+          <p class="eyebrow">Signature rituals</p>
+          <h2>Complete journeys, thoughtfully composed</h2>
+          <p>Several therapies in one unbroken visit. Pick the one that suits your day.</p>
+        </header>
+
+        <div class="tabs" data-tabs>
+          <div class="tab-list" role="tablist" aria-label="Signature rituals">
+            <button type="button" role="tab" id="tab-serenity" aria-controls="panel-serenity" aria-selected="true">Serenity<small>90 min</small></button>
+            <button type="button" role="tab" id="tab-radiance" aria-controls="panel-radiance" aria-selected="false" tabindex="-1">Radiance<small>120 min</small></button>
+            <button type="button" role="tab" id="tab-sultana" aria-controls="panel-hammam" aria-selected="false" tabindex="-1">Marble<small>90 min</small></button>
+            <button type="button" role="tab" id="tab-together" aria-controls="panel-together" aria-selected="false" tabindex="-1">Together<small>90 min</small></button>
+          </div>
+
+          <article class="panel" id="panel-serenity" role="tabpanel" aria-labelledby="tab-serenity">
+            <div class="arch arch-panel"><div class="ph tx-ripple"><span>Serenity ritual</span><small>1000 × 1200</small></div></div>
+            <div class="panel-body">
+              <p class="eyebrow">Private · 90 minutes</p>
+              <h3>The Serenity Ritual</h3>
+              <p>A calm private session that moves from water to touch to warmth, ending with something refreshing.</p>
+              <ul class="checks">
+                <li><svg class="icon"><use href="#i-check"/></svg>Jacuzzi soak</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Signature massage</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Steam</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Refreshment</li>
+              </ul>
+              <div class="panel-foot">
+                <p class="panel-price"><span>Investment</span>On request</p>
+                <button type="button" class="btn btn-accent" data-book="the Serenity Ritual">Book Appointment</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel" id="panel-radiance" role="tabpanel" aria-labelledby="tab-radiance">
+            <div class="arch arch-panel"><div class="ph tx-grain"><span>Radiance ritual</span><small>1000 × 1200</small></div></div>
+            <div class="panel-body">
+              <p class="eyebrow">Extended · 120 minutes</p>
+              <h3>The Radiance Ritual</h3>
+              <p>Our longest visit. A body polish is added so your skin glows long after you leave.</p>
+              <ul class="checks">
+                <li><svg class="icon"><use href="#i-check"/></svg>Jacuzzi soak</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Body polish</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Signature massage</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Steam</li>
+              </ul>
+              <div class="panel-foot">
+                <p class="panel-price"><span>Investment</span>On request</p>
+                <button type="button" class="btn btn-accent" data-book="the Radiance Ritual">Book Appointment</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel" id="panel-hammam" role="tabpanel" aria-labelledby="tab-sultana">
+            <div class="arch arch-panel"><div class="ph tx-flute"><span>Marble ritual</span><small>1000 × 1200</small></div></div>
+            <div class="panel-body">
+              <p class="eyebrow">Hammam · 90 minutes</p>
+              <h3>The Marble Ritual</h3>
+              <p>A traditional Hammam sequence of heat, water and foam, followed by quiet rest.</p>
+              <ul class="checks">
+                <li><svg class="icon"><use href="#i-check"/></svg>Hammam wash</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Full-body scrub</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Steam</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Relaxation time</li>
+              </ul>
+              <div class="panel-foot">
+                <p class="panel-price"><span>Investment</span>On request</p>
+                <button type="button" class="btn btn-accent" data-book="the Marble Ritual">Book Appointment</button>
+              </div>
+            </div>
+          </article>
+
+          <article class="panel" id="panel-together" role="tabpanel" aria-labelledby="tab-together">
+            <div class="arch arch-panel"><div class="ph tx-orbs"><span>Together ritual</span><small>1000 × 1200</small></div></div>
+            <div class="panel-body">
+              <p class="eyebrow">For two · 90 minutes</p>
+              <h3>The Together Ritual</h3>
+              <p>Side by side from start to finish, in a suite that is yours alone.</p>
+              <ul class="checks">
+                <li><svg class="icon"><use href="#i-check"/></svg>Jacuzzi for two</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Side-by-side massage</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Steam</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Refreshments</li>
+              </ul>
+              <div class="panel-foot">
+                <p class="panel-price"><span>Investment</span>On request</p>
+                <button type="button" class="btn btn-accent" data-book="the Together Ritual">Book Appointment</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ GALLERY ============ -->
+    <section class="section" id="gallery">
+      <div class="container">
+        <header class="section-head split" data-reveal>
+          <div>
+            <p class="eyebrow">Inside the sanctuary</p>
+            <h2>Soft light, still water, closed doors</h2>
+          </div>
+          <div class="carousel-controls">
+            <button type="button" class="round-btn" data-slide="-1" aria-label="Previous photos"><svg class="icon"><use href="#i-prev"/></svg></button>
+            <button type="button" class="round-btn" data-slide="1" aria-label="Next photos"><svg class="icon"><use href="#i-next"/></svg></button>
+          </div>
+        </header>
+      </div>
+
+      <!-- IMAGE PLACEHOLDERS: replace each .ph with <img src="assets/img/gallery-1.jpg" alt="..." loading="lazy"> -->
+      <ul class="carousel" data-carousel tabindex="0" aria-label="Photo gallery">
+        <li><figure><div class="shot"><div class="ph tx-flute"><span>Reception</span><small>900 × 1100</small></div></div><figcaption>The welcome</figcaption></figure></li>
+        <li><figure><div class="shot"><div class="ph tx-dunes"><span>Lounge</span><small>900 × 1100</small></div></div><figcaption>The lounge</figcaption></figure></li>
+        <li><figure><div class="shot"><div class="ph tx-cloud"><span>Hammam room</span><small>900 × 1100</small></div></div><figcaption>The Hammam</figcaption></figure></li>
+        <li><figure><div class="shot"><div class="ph tx-ripple"><span>Jacuzzi suite</span><small>900 × 1100</small></div></div><figcaption>The water suite</figcaption></figure></li>
+        <li><figure><div class="shot"><div class="ph tx-grain"><span>Therapy room</span><small>900 × 1100</small></div></div><figcaption>The treatment room</figcaption></figure></li>
+        <li><figure><div class="shot"><div class="ph tx-orbs"><span>Couples suite</span><small>900 × 1100</small></div></div><figcaption>The suite for two</figcaption></figure></li>
+      </ul>
+    </section>
+
+    <!-- ============ REVIEWS ============ -->
+    <section class="section section-tint reviews" id="reviews">
+      <div class="container">
+        <header class="section-head center" data-reveal>
+          <p class="eyebrow">Guest words</p>
+          <p class="score">–.–</p>
+          <p class="stars" aria-hidden="true">
+            <svg class="icon icon-solid"><use href="#i-star"/></svg><svg class="icon icon-solid"><use href="#i-star"/></svg><svg class="icon icon-solid"><use href="#i-star"/></svg><svg class="icon icon-solid"><use href="#i-star"/></svg><svg class="icon icon-solid"><use href="#i-star"/></svg>
+          </p>
+          <h2>What our guests say</h2>
+          <p>Average from [number] reviews.</p>
+        </header>
+
+        <!-- Add only genuine reviews from real guests -->
+        <ul class="review-grid">
+          <li data-reveal><blockquote><p>Guest review will appear here. Two or three lines about the visit, in the guest's own words.</p><footer>Guest name · Source</footer></blockquote></li>
+          <li data-reveal><blockquote><p>Guest review will appear here. Two or three lines about the visit, in the guest's own words.</p><footer>Guest name · Source</footer></blockquote></li>
+          <li data-reveal><blockquote><p>Guest review will appear here. Two or three lines about the visit, in the guest's own words.</p><footer>Guest name · Source</footer></blockquote></li>
+        </ul>
+      </div>
+      <svg class="dunes" viewBox="0 0 1440 240" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+        <path class="d1" d="M0 130C230 30 430 50 660 120S1150 190 1440 50V240H0Z"/>
+        <path class="d2" d="M0 180C270 110 490 220 780 160S1220 80 1440 150V240H0Z"/>
+        <path class="d3" d="M0 218C310 165 630 245 920 210S1260 175 1440 205V240H0Z"/>
+      </svg>
+    </section>
+
+    <!-- ============ HOW BOOKING WORKS ============ -->
+    <section class="section steps-section">
+      <div class="container">
+        <header class="section-head center" data-reveal>
+          <p class="eyebrow">Reserving your visit</p>
+          <h2>Three easy steps</h2>
+        </header>
+
+        <ol class="steps">
+          <li data-reveal><span class="numeral">I</span><h3>Call or message</h3><p>Tell us the therapy you have in mind and the day you prefer.</p></li>
+          <li data-reveal><span class="numeral">II</span><h3>Confirm your time</h3><p>We confirm availability and what is included before you set out.</p></li>
+          <li data-reveal><span class="numeral">III</span><h3>Arrive and unwind</h3><p>Come a few minutes early. Your suite will be ready.</p></li>
+        </ol>
+
+        <div class="center" data-reveal>
+          <button type="button" class="btn btn-dark btn-lg" data-book>Book Appointment</button>
+          <p class="fineprint">Evenings and weekends fill first.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ VISIT ============ -->
+    <section class="section section-tint visit" id="visit">
+      <div class="container">
+        <header class="section-head" data-reveal>
+          <p class="eyebrow">Visit us</p>
+          <h2>Find us in [Area]</h2>
+        </header>
+
+        <div class="visit-grid">
+          <div class="visit-info" data-reveal>
+            <address>[Floor, building number],<br>[Street name], [Landmark],<br>[Area], [City] [PIN code]</address>
+            <ul>
+              <li><svg class="icon"><use href="#i-clock"/></svg><p><strong data-hours>10 AM – 10 PM</strong><span>Every day of the week</span></p></li>
+              <li><svg class="icon"><use href="#i-phone"/></svg><p><strong data-phone-text>+91 00000 00000</strong><span>Calls and WhatsApp</span></p></li>
+            </ul>
+            <button type="button" class="btn btn-dark" data-book>Book Appointment</button>
+          </div>
+
+          <!-- MAP PLACEHOLDER: a static map image is safer than an embedded third-party map -->
+          <div class="map" data-reveal><div class="ph tx-contour"><span>Location map</span><small>1200 × 800</small></div></div>
+        </div>
+
+        <div class="nearby" data-reveal>
+          <h3>Coming from nearby?</h3>
+          <ul>
+            <li><strong>[Area 1]</strong><span>[–] km</span></li>
+            <li><strong>[Area 2]</strong><span>[–] km</span></li>
+            <li><strong>[Area 3]</strong><span>[–] km</span></li>
+            <li><strong>[Area 4]</strong><span>[–] km</span></li>
+            <li><strong>[Area 5]</strong><span>[–] km</span></li>
+            <li><strong>[Area 6]</strong><span>[–] km</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ FAQ ============ -->
+    <section class="section" id="faq">
+      <div class="container narrow">
+        <header class="section-head center" data-reveal>
+          <p class="eyebrow">Good to know</p>
+          <h2>Frequently asked questions</h2>
+        </header>
+
+        <div class="faq">
+          <details name="faq"><summary>How do I book an appointment?</summary><p>Tap any Book Appointment button, then choose to call us or send a WhatsApp message.</p></details>
+          <details name="faq"><summary>Where are you located?</summary><p>[Full address and nearest landmark.]</p></details>
+          <details name="faq"><summary>What are your opening hours?</summary><p>We are open <span data-hours>10 AM – 10 PM</span>, every day.</p></details>
+          <details name="faq"><summary>How much does a visit cost?</summary><p>Therapies start from ₹ [amount]. Rituals are priced on request.</p></details>
+          <details name="faq"><summary>Do I need to book in advance?</summary><p>We recommend it, especially for evenings, weekends and couples suites.</p></details>
+          <details name="faq"><summary>What should I bring?</summary><p>[List what is provided and what guests should bring.]</p></details>
+          <details name="faq"><summary>Can I visit as a couple?</summary><p>Yes. Choose the Couples Retreat or the Together Ritual when you book.</p></details>
+          <details name="faq"><summary>What is your cancellation policy?</summary><p>[Cancellation and rescheduling terms.]</p></details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============ CLOSING CALL TO ACTION ============ -->
+    <section class="cta">
+      <div class="container cta-inner" data-reveal>
+        <svg class="icon icon-lg"><use href="#i-lotus"/></svg>
+        <h2>Give yourself <span class="accent">an hour that is yours.</span></h2>
+        <p>Speak with us and reserve your time.</p>
+        <button type="button" class="btn btn-accent btn-lg" data-book>Book Appointment</button>
+        <noscript><p class="fineprint">Please turn on JavaScript to use the Book Appointment buttons.</p></noscript>
+      </div>
+    </section>
+  </main>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div>
+        <p class="brand-name">Your Spa Name</p>
+        <p class="tagline">[Your tagline goes here]</p>
+      </div>
+      <div>
+        <h2>Explore</h2>
+        <ul>
+          <li><a href="#therapies">Therapies</a></li>
+          <li><a href="#rituals">Signature rituals</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#faq">Questions</a></li>
+        </ul>
+      </div>
+      <div>
+        <h2>Visit</h2>
+        <p>[Street name], [Area]<br>[City] [PIN code]</p>
+        <p data-hours>10 AM – 10 PM</p>
+      </div>
+      <div>
+        <h2>Reserve</h2>
+        <p data-phone-text>+91 00000 00000</p>
+        <button type="button" class="btn btn-ghost" data-book>Book Appointment</button>
+      </div>
+    </div>
+    <div class="container footer-base">
+      <p>© <span data-year>2026</span> Your Spa Name. All rights reserved.</p>
+      <p>This website uses no cookies, forms or trackers.</p>
+    </div>
+  </footer>
+
+  <!-- Mobile booking bar -->
+  <div class="mobile-bar">
+    <button type="button" class="btn btn-accent" data-book>Book Appointment</button>
+  </div>
+
+  <!-- Booking chooser: the only place that leads off the page -->
+  <dialog class="booking" data-booking aria-labelledby="booking-title">
+    <div class="booking-box" tabindex="-1" autofocus>
+      <button type="button" class="booking-close" data-close aria-label="Close"><svg class="icon"><use href="#i-close"/></svg></button>
+      <svg class="icon icon-lg"><use href="#i-lotus"/></svg>
+      <h2 id="booking-title">Book an appointment</h2>
+      <p data-booking-service>How would you like to reach us?</p>
+      <a class="choice" data-call href="#">
+        <svg class="icon"><use href="#i-phone"/></svg>
+        <span><strong>Call us</strong><small data-phone-text>+91 00000 00000</small></span>
+      </a>
+      <a class="choice" data-whatsapp href="#" target="_blank" rel="noopener noreferrer">
+        <svg class="icon"><use href="#i-chat"/></svg>
+        <span><strong>WhatsApp</strong><small>Send us a message</small></span>
+      </a>
+      <p class="fineprint" data-placeholder-note hidden>Demo number: add your real number in js/config.js.</p>
+    </div>
+  </dialog>
+</body>
+</html>

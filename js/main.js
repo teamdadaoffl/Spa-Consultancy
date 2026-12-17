@@ -1,0 +1,174 @@
+/* Site behaviour. Text is only ever set with textContent, never innerHTML. */
+(() => {
+  "use strict";
+
+  const config = window.SPA_CONFIG || {};
+  const $ = (selector, root = document) => root.querySelector(selector);
+  const $$ = (selector, root = document) => Array.from(root.querySelectorAll(selector));
+  const setText = (selector, value) => $$(selector).forEach((el) => { el.textContent = value; });
+
+  setText("[data-year]", String(new Date().getFullYear()));
+
+  /* ---------- Opening hours ---------- */
+  const formatHour = (h) => `${h % 12 || 12} ${h % 24 < 12 ? "AM" : "PM"}`;
+  const { opensAt, closesAt, timeZone } = config;
+
+  if (Number.isInteger(opensAt) && Number.isInteger(closesAt)) {
+    setText("[data-hours]", `${formatHour(opensAt)} – ${formatHour(closesAt)}`);
+
+    const updateStatus = () => {
+      const hour = Number(new Intl.DateTimeFormat("en-GB", { hour: "2-digit", hourCycle: "h23", timeZone }).format(new Date()));
+      const open = hour >= opensAt && hour < closesAt;
+      setText("[data-open-status]", open ? `Open now · until ${formatHour(closesAt)}` : `Closed now · opens ${formatHour(opensAt)}`);
+      $("[data-status-dot]").classList.toggle("is-open", open);
+    };
+    updateStatus();
+    setInterval(updateStatus, 60000);
+  }
+
+  /* ---------- Booking: phone or WhatsApp ---------- */
+  const dialog = $("[data-booking]");
+  const callLink = $("[data-call]");
+  const chatLink = $("[data-whatsapp]");
+
+  // Keep digits only, so nothing unexpected can end up inside a link
+  const digits = (value) => String(value || "").replace(/\D/g, "");
+  const isNumber = (value) => /^\d{8,15}$/.test(value);
+  const phone = digits(config.phone);
+  const whatsapp = digits(config.whatsapp);
+
+  if (isNumber(phone)) setText("[data-phone-text]", String(config.phone));
+  $("[data-placeholder-note]").hidden = !/0{8}/.test(phone + " " + whatsapp);
+
+  const openBooking = (service) => {
+    const message = String(config.whatsappMessage || "")
+      .replace("{service}", service ? ` for ${service}` : "");
+
+    callLink.hidden = !isNumber(phone);
+    chatLink.hidden = !isNumber(whatsapp);
+    if (isNumber(phone)) callLink.href = `tel:+${phone}`;
+    if (isNumber(whatsapp)) chatLink.href = `https://wa.me/${whatsapp}?text=${encodeURIComponent(message)}`;
+
+    setText("[data-booking-service]", service ? `For ${service}. How would you like to reach us?` : "How would you like to reach us?");
+    if (typeof dialog.showModal !== "function") { // very old iPhones: go straight to the call
+      window.location.href = `tel:+${phone}`;
+      return;
+    }
+    dialog.showModal();
+    document.documentElement.classList.add("is-locked"); // stop the page scrolling behind
+  };
+
+  dialog.addEventListener("close", () => document.documentElement.classList.remove("is-locked"));
+
+  document.addEventListener("click", (event) => {
+    const trigger = event.target.closest("[data-book]");
+    if (trigger) openBooking(trigger.dataset.book);
+  });
+
+  dialog.addEventListener("click", (event) => {
+    // Close on the backdrop, the close button, or once a choice has been made
+    // The short delay lets iOS follow the call or WhatsApp link before the dialog disappears
+    if (event.target === dialog || event.target.closest("[data-close]")) dialog.close();
+    else if (event.target.closest(".choice")) setTimeout(() => dialog.close(), 300);
+  });
+
+  /* ---------- Header and mobile menu ---------- */
+  const header = $("[data-header]");
+  const toggle = $("[data-menu-toggle]");
+  const nav = $("#site-nav");
+
+  const setMenu = (open) => {
+    nav.classList.toggle("is-open", open);
+    toggle.setAttribute("aria-expanded", String(open));
+    updateHeader();
+  };
+  const updateHeader = () => {
+    header.classList.toggle("is-solid", window.scrollY > 20 || nav.classList.contains("is-open"));
+  };
+
+  toggle.addEventListener("click", () => setMenu(toggle.getAttribute("aria-expanded") !== "true"));
+  nav.addEventListener("click", (event) => { if (event.target.closest("a")) setMenu(false); });
+  document.addEventListener("keydown", (event) => {
+    if (event.key === "Escape" && nav.classList.contains("is-open")) {
+      setMenu(false);
+      toggle.focus();
+    }
+  });
+  window.addEventListener("scroll", updateHeader, { passive: true });
+  updateHeader();
+
+  /* ---------- Ritual tabs ---------- */
+  const tabRoot = $("[data-tabs]");
+  const tabs = $$('[role="tab"]', tabRoot);
+
+  const selectTab = (selected) => {
+    tabs.forEach((tab) => {
+      const active = tab === selected;
+      tab.setAttribute("aria-selected", String(active));
+      tab.tabIndex = active ? 0 : -1;
+      document.getElementById(tab.getAttribute("aria-controls")).hidden = !active;
+    });
+  };
+
+  tabRoot.classList.add("has-tabs");
+  selectTab(tabs[0]);
+
+  tabs.forEach((tab, index) => {
+    tab.addEventListener("click", () => selectTab(tab));
+    tab.addEventListener("keydown", (event) => {
+      const target = {
+        ArrowRight: (index + 1) % tabs.length,
+        ArrowLeft: (index - 1 + tabs.length) % tabs.length,
+        Home: 0,
+        End: tabs.length - 1
+      }[event.key];
+      if (target === undefined) return;
+      event.preventDefault();
+      tabs[target].focus();
+      selectTab(tabs[target]);
+    });
+  });
+
+  /* ---------- Gallery carousel ---------- */
+  const carousel = $("[data-carousel]");
+  const arrows = $$("[data-slide]");
+
+  const updateArrows = () => {
+    const end = carousel.scrollWidth - carousel.clientWidth - 2;
+    arrows.forEach((arrow) => {
+      arrow.disabled = arrow.dataset.slide === "-1" ? carousel.scrollLeft <= 2 : carousel.scrollLeft >= end;
+    });
+  };
+
+  arrows.forEach((arrow) => {
+    arrow.addEventListener("click", () => {
+      const slide = $("li", carousel);
+      carousel.scrollBy({ left: Number(arrow.dataset.slide) * (slide.offsetWidth + 22), behavior: "smooth" });
+    });
+  });
+  carousel.addEventListener("scroll", updateArrows, { passive: true });
+  window.addEventListener("resize", updateArrows);
+  updateArrows();
+
+  /* ---------- One FAQ open at a time (for browsers without details[name]) ---------- */
+  const questions = $$(".faq details");
+  questions.forEach((item) => {
+    item.addEventListener("toggle", () => {
+      if (item.open) questions.forEach((other) => { if (other !== item) other.open = false; });
+    });
+  });
+
+  /* ---------- Gentle reveal on scroll ---------- */
+  if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        entry.target.classList.add("is-visible");
+        observer.unobserve(entry.target);
+      });
+    }, { rootMargin: "0px 0px -8% 0px" });
+
+    $$("[data-reveal]").forEach((el) => observer.observe(el));
+    document.documentElement.classList.add("can-reveal");
+  }
+})();
