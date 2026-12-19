@@ -1,0 +1,240 @@
+SEO WORDS - JAPANESE ASIAN SPA
+==============================
+Status: v2. Updated with the spa name, the real therapy list, session lengths and memberships.
+
+Still to replace:  [City]  [Area]  [Landmark]  [Nearby Area]
+Still to add later: prices (section 9) and opening hours.
+Do not publish this file. It is a working note and lives outside the public folder.
+
+
+1. BRAND KEYWORDS
+-----------------
+Japanese Asian Spa
+Japanese Asian Spa [City]
+Japanese Asian Spa [Area]
+Japanese Asian Spa near me
+Japanese Asian Spa booking
+Japanese Asian Spa WhatsApp
+Japanese Asian Spa contact number
+
+
+2. MAIN KEYWORDS (home page)
+----------------------------
+spa in [City]
+spa in [Area]
+spa near me
+massage spa in [Area]
+massage centre in [City]
+body massage in [Area]
+full body massage near me
+spa and wellness centre in [City]
+day spa in [City]
+spa near [Landmark]
+luxury spa in [City]
+premium spa in [City]
+
+
+3. THERAPY KEYWORDS (one set per therapy on the site)
+-----------------------------------------------------
+Deep Tissue Massage
+  deep tissue massage in [City]
+  deep tissue massage near me
+  deep tissue massage in [Area]
+  deep tissue massage for tight muscles
+  deep tissue massage for back and shoulders
+
+Swedish Massage
+  Swedish massage in [City]
+  Swedish massage near me
+  Swedish massage in [Area]
+  relaxing Swedish massage
+
+Aroma Massage
+  aroma massage in [City]
+  aromatherapy massage near me
+  aroma oil massage in [Area]
+  aromatherapy massage for relaxation
+
+Balinese Massage
+  Balinese massage in [City]
+  Balinese massage near me
+  Balinese massage in [Area]
+  traditional Balinese massage
+
+Thai Massage
+  Thai massage in [City]
+  Thai massage near me
+  Thai dry massage
+  Thai oil massage
+  Thai stretching massage
+
+Couple Massage
+  couple massage in [City]
+  couple massage near me
+  couple spa in [Area]
+  couples massage for two
+  romantic spa date in [City]
+  anniversary spa in [City]
+
+Hammam Bath
+  Hammam bath in [City]
+  Hammam near me
+  Turkish Hammam in [City]
+  Hammam spa in [Area]
+  Hammam bath and scrub
+
+Body Scrub and Gel Cream
+  body scrub in [City]
+  body scrub near me
+  body scrub spa in [Area]
+  body exfoliation treatment
+  gel cream body treatment
+
+Jacuzzi Spa
+  Jacuzzi spa in [City]
+  Jacuzzi spa near me
+  spa with Jacuzzi in [Area]
+  Jacuzzi session booking
+  warm water Jacuzzi spa
+
+
+4. SESSION LENGTH KEYWORDS
+--------------------------
+60 minute massage in [City]
+75 minute massage in [City]
+90 minute massage in [City]
+90 minute Jacuzzi session
+120 minute Jacuzzi session
+90 minute Hammam bath
+120 minute Hammam bath
+long massage session near me
+
+
+5. DRY, OIL AND CREAM MASSAGE KEYWORDS
+--------------------------------------
+dry massage in [City]
+oil massage near me
+cream massage in [Area]
+dry or oil massage options
+
+
+6. MEMBERSHIP KEYWORDS
+----------------------
+spa membership in [City]
+massage membership near me
+spa membership plans in [Area]
+monthly massage membership
+regular massage plan
+
+
+7. LOCAL KEYWORDS (repeat for each real nearby area)
+----------------------------------------------------
+spa near [Nearby Area]
+massage near [Nearby Area]
+couple massage near [Nearby Area]
+Hammam near [Nearby Area]
+Jacuzzi spa near [Nearby Area]
+spa open now in [Area]
+spa open on Sunday in [Area]
+late evening spa in [Area]
+
+
+8. BOOKING KEYWORDS
+-------------------
+book spa appointment in [City]
+spa booking on WhatsApp
+call to book a massage in [Area]
+same day spa booking
+massage appointment near me
+book couple massage in [City]
+
+
+9. PRICE KEYWORDS (add to the site once prices are decided)
+-----------------------------------------------------------
+massage price in [City]
+spa price in [Area]
+spa packages in [City]
+Hammam price in [City]
+Jacuzzi spa price in [City]
+couple massage price in [City]
+affordable spa in [City]
+membership price for massage
+
+
+10. OCCASION AND BENEFIT KEYWORDS
+---------------------------------
+spa for relaxation
+spa for stress relief
+massage after a long work week
+self-care spa day in [City]
+weekend spa in [City]
+spa gift for a couple
+massage for tired muscles
+
+
+11. LONG QUESTIONS (good for the FAQ section and blog posts)
+------------------------------------------------------------
+what is the difference between Deep Tissue and Swedish massage
+what happens in a Hammam bath
+how long does a full body massage take
+how long should a Jacuzzi session be
+what is Balinese massage
+what is Thai dry massage
+what is aroma massage
+is a couple massage worth it
+should I book a spa in advance
+how do spa membership plans work
+
+
+12. PAGE TITLES AND DESCRIPTIONS (for the .com website)
+-------------------------------------------------------
+Home
+  Title: Japanese Asian Spa | Massage, Hammam and Jacuzzi in [Area], [City]
+  Description: Deep Tissue, Swedish, Aroma and Balinese massage, Thai therapy, Hammam and Jacuzzi at Japanese Asian Spa, [Area], [City]. Book by phone or WhatsApp.
+
+Massage (if a separate page is made)
+  Title: Body Massage in [City] | Japanese Asian Spa
+  Description: Deep Tissue, Swedish, Aroma, Balinese and Thai massage in 60, 75 and 90 minute sessions in [Area]. Call or WhatsApp to book.
+
+Hammam (if a separate page is made)
+  Title: Hammam Bath in [City] | Japanese Asian Spa
+  Description: A traditional Hammam bath in 90 or 120 minute sessions in [Area]. Call or WhatsApp to book.
+
+Jacuzzi (if a separate page is made)
+  Title: Jacuzzi Spa in [City] | Japanese Asian Spa
+  Description: Warm-water Jacuzzi sessions of 90 or 120 minutes in [Area]. Call or WhatsApp to book.
+
+Couples (if a separate page is made)
+  Title: Couple Massage in [City] | Japanese Asian Spa
+  Description: Unwind side by side with a couple massage at Japanese Asian Spa, [Area]. Reserve by phone or WhatsApp.
+
+Memberships (if a separate page is made)
+  Title: Spa Membership in [City] | Japanese Asian Spa
+  Description: Membership plans for regular guests at Japanese Asian Spa, [Area]. Ask us for the current options.
+
+
+13. IMAGE ALT TEXT (use when real photos are added)
+---------------------------------------------------
+Japanese Asian Spa logo
+Reception area at Japanese Asian Spa, [Area]
+Massage room at Japanese Asian Spa in [City]
+Hammam room at Japanese Asian Spa
+Jacuzzi at Japanese Asian Spa, [Area]
+Couple massage room at Japanese Asian Spa
+Relaxation lounge at Japanese Asian Spa in [City]
+
+
+14. HOW TO USE THESE
+--------------------
+- One main keyword per page: in the title, the main heading and the first paragraph.
+- Use the others naturally in sub-headings and text. Repeating them unnaturally hurts ranking.
+- Google ignores the "keywords" meta tag, so these belong in visible text and titles.
+- Keep the spa name, address and phone identical on the website, Google Business Profile and directories.
+- Use words like "best", "certified" and ratings only when they are true and can be shown.
+- Do not add health-cure claims.
+- Adult-oriented search terms are left out on purpose: they bring the wrong visitors and can get
+  listings and ads restricted.
+- Removed from v1 because they are not on the spa's list: hot stone, foot reflexology, steam bath,
+  body polishing, VVIP and international therapies.
+- These words are picked for relevance. They have not been checked for search volume. Check them in
+  Google Keyword Planner once the city and area are known.

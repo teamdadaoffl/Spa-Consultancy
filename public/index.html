@@ -2,17 +2,15 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <!-- Security policy: only files from this site may load. Matching HTTP headers are in _headers, .htaccess and vercel.json -->
   <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0a1c18">
-  <!-- Stops iPhones turning numbers and addresses into tappable links: only Book Appointment should lead out -->
   <meta name="format-detection" content="telephone=no, address=no, email=no, date=no">
-  <title>Your Spa Name | Premium Spa in [Area], [City]</title>
-  <meta name="description" content="Private Hammam, hydrotherapy and massage suites in [Area], [City]. Book an appointment by phone or WhatsApp.">
-  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+  <title>Japanese Asian Spa | Massage, Hammam and Jacuzzi in [Area], [City]</title>
+  <meta name="description" content="Deep Tissue, Swedish, Aroma and Balinese massage, Thai therapy, Hammam and Jacuzzi at Japanese Asian Spa, [Area], [City]. Book by phone or WhatsApp.">
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon.png">
+  <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/config.js" defer></script>
   <script src="js/main.js" defer></script>
@@ -37,14 +35,13 @@
   <header class="site-header" data-header>
     <div class="container header-inner">
       <a class="brand" href="#top">
-        <!-- LOGO PLACEHOLDER: replace with <img src="assets/img/logo.svg" alt="Your Spa Name"> -->
-        <span class="brand-mark"><svg class="icon"><use href="#i-lotus"/></svg></span>
-        <span class="brand-name">Your Spa Name</span>
+        <img class="brand-mark" src="assets/images/logo-emblem.png" alt="" width="60" height="43">
+        <span class="brand-name">Japanese Asian Spa</span>
       </a>
 
       <nav class="site-nav" id="site-nav" aria-label="Main">
         <a href="#therapies">Therapies</a>
-        <a href="#rituals">Rituals</a>
+        <a href="#sessions">Sessions</a>
         <a href="#gallery">Gallery</a>
         <a href="#reviews">Reviews</a>
         <a href="#visit">Visit</a>
@@ -62,204 +59,206 @@
 
   <main id="main">
 
-    <!-- ============ HERO ============ -->
     <section class="hero" id="top">
       <div class="container hero-grid">
         <div class="hero-copy">
-          <p class="status"><span class="status-dot" data-status-dot></span><span data-open-status>Open daily</span></p>
+          <p class="status" data-status hidden><span class="status-dot" data-status-dot></span><span data-open-status></span></p>
           <h1>Unhurried rituals, <span class="accent">quietly perfected.</span></h1>
-          <p class="lead">Private Hammam, hydrotherapy and massage suites in [Area], [City]. Step out of the day and stay a while.</p>
+          <p class="lead">Deep Tissue, Swedish, Aroma and Balinese massage, Thai therapy, Hammam and Jacuzzi in [Area], [City]. Step out of the day and stay a while.</p>
           <div class="hero-actions">
             <button type="button" class="btn btn-accent btn-lg" data-book>Book Appointment <svg class="icon" aria-hidden="true"><use href="#i-next"/></svg></button>
             <p class="hero-note">By phone or WhatsApp.<br>No forms to fill.</p>
           </div>
           <ul class="hero-stats">
-            <li><strong>–.–</strong><span>Guest rating</span></li>
-            <li><strong>4</strong><span>Signature rituals</span></li>
-            <li><strong>90–120</strong><span>Minute journeys</span></li>
+            <li><strong>9</strong><span>Signature therapies</span></li>
+            <li><strong>60–120</strong><span>Minute sessions</span></li>
+            <li><strong>2</strong><span>Ways to book</span></li>
           </ul>
         </div>
 
         <div class="hero-art">
-          <!-- IMAGE PLACEHOLDER: replace the .ph block with <img src="assets/img/hero.jpg" alt="..."> -->
           <div class="arch arch-hero">
             <div class="ph tx-sunset"><span>Hero photo</span><small>1200 × 1500</small></div>
           </div>
           <div class="float-card">
-            <span>Therapies from</span>
-            <strong>₹ —</strong>
-            <em>Private suites</em>
+            <span>Sessions from</span>
+            <strong>60 min</strong>
+            <em>Call or WhatsApp to book</em>
           </div>
         </div>
       </div>
       <div class="water" aria-hidden="true"></div>
     </section>
 
-    <!-- ============ MOVING BAND (decorative; the list is repeated for a seamless loop) ============ -->
     <div class="marquee" aria-hidden="true">
-      <div class="marquee-track"><span>Hammam</span><span>Jacuzzi</span><span>Massage</span><span>Body polish</span><span>Steam</span><span>Couples</span><span>World therapies</span><span>Hammam</span><span>Jacuzzi</span><span>Massage</span><span>Body polish</span><span>Steam</span><span>Couples</span><span>World therapies</span></div>
+      <div class="marquee-track"><span>Deep Tissue</span><span>Swedish</span><span>Aroma</span><span>Balinese</span><span>Thai</span><span>Couple Massage</span><span>Hammam Bath</span><span>Body Scrub</span><span>Jacuzzi</span><span>Deep Tissue</span><span>Swedish</span><span>Aroma</span><span>Balinese</span><span>Thai</span><span>Couple Massage</span><span>Hammam Bath</span><span>Body Scrub</span><span>Jacuzzi</span></div>
     </div>
 
-    <!-- ============ THERAPIES ============ -->
     <section class="section" id="therapies">
       <div class="container">
         <header class="section-head center" data-reveal>
           <p class="eyebrow">The menu</p>
           <h2>Choose your therapy</h2>
-          <p>Each therapy can be booked on its own. Prices start from ₹ [amount].</p>
+          <p>Every therapy can be booked on its own. Tap Book Appointment on any card to begin.</p>
         </header>
 
         <ul class="therapy-grid">
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-flute"><span>Hammam</span><small>800 × 1000</small></div></div>
-            <h3>Hammam Ritual</h3>
-            <p>Warm marble, rich foam and a thorough cleanse.</p>
-            <p class="price">From ₹ —</p>
-            <button type="button" class="link-btn" data-book="Hammam Ritual">Book Appointment</button>
+            <div class="arch arch-card"><div class="ph tx-grain"><span>Deep Tissue</span><small>800 × 880</small></div></div>
+            <h3>Deep Tissue Massage</h3>
+            <p>Firm, focused pressure that works into tight, tired muscles.</p>
+            <p class="meta">60 · 75 · 90 min</p>
+            <button type="button" class="link-btn" data-book="Deep Tissue Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-ripple"><span>Hydrotherapy</span><small>800 × 1000</small></div></div>
-            <h3>Hydrotherapy Jacuzzi</h3>
-            <p>A private tub to loosen tired muscles.</p>
-            <p class="price">From ₹ —</p>
-            <button type="button" class="link-btn" data-book="Hydrotherapy Jacuzzi">Book Appointment</button>
+            <div class="arch arch-card"><div class="ph tx-dunes"><span>Swedish</span><small>800 × 880</small></div></div>
+            <h3>Swedish Massage</h3>
+            <p>Long, flowing strokes for deep relaxation and an easy mind.</p>
+            <p class="meta">60 · 75 · 90 min</p>
+            <button type="button" class="link-btn" data-book="Swedish Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-grain"><span>Massage</span><small>800 × 1000</small></div></div>
-            <h3>Signature Massage</h3>
-            <p>Full-body work at the pressure you prefer.</p>
-            <p class="price">From ₹ —</p>
-            <button type="button" class="link-btn" data-book="Signature Massage">Book Appointment</button>
+            <div class="arch arch-card"><div class="ph tx-cloud"><span>Aroma</span><small>800 × 880</small></div></div>
+            <h3>Aroma Massage</h3>
+            <p>Gentle, unhurried massage with fragrant oils to calm the senses.</p>
+            <p class="meta">60 · 75 · 90 min</p>
+            <button type="button" class="link-btn" data-book="Aroma Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-speckle"><span>Body polish</span><small>800 × 1000</small></div></div>
-            <h3>Body Polish</h3>
-            <p>Gentle exfoliation for soft, fresh skin.</p>
-            <p class="price">From ₹ —</p>
-            <button type="button" class="link-btn" data-book="Body Polish">Book Appointment</button>
+            <div class="arch arch-card"><div class="ph tx-contour"><span>Balinese</span><small>800 × 880</small></div></div>
+            <h3>Balinese Massage</h3>
+            <p>Rhythmic kneading and stretching in the traditional Balinese style.</p>
+            <p class="meta">60 · 75 · 90 min</p>
+            <button type="button" class="link-btn" data-book="Balinese Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-cloud"><span>Steam</span><small>800 × 1000</small></div></div>
-            <h3>Steam Room</h3>
-            <p>Quiet, enveloping heat before or after.</p>
-            <p class="price">From ₹ —</p>
-            <button type="button" class="link-btn" data-book="Steam Room">Book Appointment</button>
+            <div class="arch arch-card"><div class="ph tx-sunset"><span>Thai</span><small>800 × 880</small></div></div>
+            <h3>Thai Massage</h3>
+            <p>Stretching and pressure work, offered dry or with oil.</p>
+            <p class="meta">60 · 75 · 90 min</p>
+            <button type="button" class="link-btn" data-book="Thai Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-orbs"><span>Couples</span><small>800 × 1000</small></div></div>
-            <h3>Couples Retreat</h3>
-            <p>One suite, two tables, shared stillness.</p>
-            <p class="price">Price on request</p>
-            <button type="button" class="link-btn" data-book="Couples Retreat">Book Appointment</button>
+            <div class="arch arch-card"><div class="ph tx-orbs"><span>Couples</span><small>800 × 880</small></div></div>
+            <h3>Couple Massage</h3>
+            <p>Side by side, so you can unwind together.</p>
+            <p class="meta">For two</p>
+            <button type="button" class="link-btn" data-book="Couple Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-dunes"><span>World therapies</span><small>800 × 1000</small></div></div>
-            <h3>World Therapies</h3>
-            <p>Techniques drawn from around the globe.</p>
-            <p class="price">Price on request</p>
-            <button type="button" class="link-btn" data-book="World Therapies">Book Appointment</button>
+            <div class="arch arch-card"><div class="ph tx-flute"><span>Hammam</span><small>800 × 880</small></div></div>
+            <h3>Hammam Bath</h3>
+            <p>Warmth, steam and a thorough cleanse in the traditional Hammam style.</p>
+            <p class="meta">90 · 120 min</p>
+            <button type="button" class="link-btn" data-book="Hammam Bath">Book Appointment</button>
           </li>
-          <li class="therapy therapy-help" data-reveal>
-            <div class="arch help-card">
-              <svg class="icon icon-lg"><use href="#i-lotus"/></svg>
-              <h3>Not sure where to begin?</h3>
-              <p>Tell us how you want to feel and we will suggest a therapy.</p>
-              <button type="button" class="btn btn-accent" data-book="advice on choosing a therapy">Book Appointment</button>
-            </div>
+          <li class="therapy" data-reveal>
+            <div class="arch arch-card"><div class="ph tx-speckle"><span>Body scrub</span><small>800 × 880</small></div></div>
+            <h3>Body Scrub &amp; Gel Cream</h3>
+            <p>Gentle exfoliation, finished with a soothing gel cream.</p>
+            <p class="meta">Skin care</p>
+            <button type="button" class="link-btn" data-book="Body Scrub and Gel Cream">Book Appointment</button>
+          </li>
+          <li class="therapy" data-reveal>
+            <div class="arch arch-card"><div class="ph tx-ripple"><span>Jacuzzi</span><small>800 × 880</small></div></div>
+            <h3>Jacuzzi Spa</h3>
+            <p>Warm, bubbling water and time to let the day go.</p>
+            <p class="meta">90 · 120 min</p>
+            <button type="button" class="link-btn" data-book="Jacuzzi Spa">Book Appointment</button>
           </li>
         </ul>
+
+        <div class="callouts">
+          <article class="callout" data-reveal>
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-lotus"/></svg>
+            <div>
+              <h3>Not sure where to begin?</h3>
+              <p>Tell us how you want to feel and we will suggest a therapy.</p>
+            </div>
+            <button type="button" class="btn btn-accent" data-book="advice on choosing a therapy">Book Appointment</button>
+          </article>
+          <article class="callout" data-reveal>
+            <svg class="icon icon-lg" aria-hidden="true"><use href="#i-star"/></svg>
+            <div>
+              <h3>Membership plans</h3>
+              <p>Visiting often? Ask about our membership plans.</p>
+            </div>
+            <button type="button" class="btn btn-accent" data-book="membership plans">Book Appointment</button>
+          </article>
+        </div>
       </div>
     </section>
 
-    <!-- ============ SIGNATURE RITUALS ============ -->
-    <section class="section section-dark" id="rituals">
+    <section class="section section-dark" id="sessions">
       <div class="container">
         <header class="section-head center" data-reveal>
-          <p class="eyebrow">Signature rituals</p>
-          <h2>Complete journeys, thoughtfully composed</h2>
-          <p>Several therapies in one unbroken visit. Pick the one that suits your day.</p>
+          <p class="eyebrow">Session lengths</p>
+          <h2>Take the time you need</h2>
+          <p>Choose a category, then decide how long you would like to stay.</p>
         </header>
 
         <div class="tabs" data-tabs>
-          <div class="tab-list" role="tablist" aria-label="Signature rituals">
-            <button type="button" role="tab" id="tab-serenity" aria-controls="panel-serenity" aria-selected="true">Serenity<small>90 min</small></button>
-            <button type="button" role="tab" id="tab-radiance" aria-controls="panel-radiance" aria-selected="false" tabindex="-1">Radiance<small>120 min</small></button>
-            <button type="button" role="tab" id="tab-sultana" aria-controls="panel-hammam" aria-selected="false" tabindex="-1">Marble<small>90 min</small></button>
-            <button type="button" role="tab" id="tab-together" aria-controls="panel-together" aria-selected="false" tabindex="-1">Together<small>90 min</small></button>
+          <div class="tab-list" role="tablist" aria-label="Session categories">
+            <button type="button" role="tab" id="tab-massage" aria-controls="panel-massage" aria-selected="true">Massage<small>60 · 75 · 90 min</small></button>
+            <button type="button" role="tab" id="tab-jacuzzi" aria-controls="panel-jacuzzi" aria-selected="false" tabindex="-1">Jacuzzi<small>90 · 120 min</small></button>
+            <button type="button" role="tab" id="tab-hammam" aria-controls="panel-hammam" aria-selected="false" tabindex="-1">Hammam<small>90 · 120 min</small></button>
           </div>
 
-          <article class="panel" id="panel-serenity" role="tabpanel" aria-labelledby="tab-serenity">
-            <div class="arch arch-panel"><div class="ph tx-ripple"><span>Serenity ritual</span><small>1000 × 1200</small></div></div>
+          <article class="panel" id="panel-massage" role="tabpanel" aria-labelledby="tab-massage">
+            <div class="arch arch-panel"><div class="ph tx-grain"><span>Massage</span><small>1000 × 1200</small></div></div>
             <div class="panel-body">
-              <p class="eyebrow">Private · 90 minutes</p>
-              <h3>The Serenity Ritual</h3>
-              <p>A calm private session that moves from water to touch to warmth, ending with something refreshing.</p>
+              <p class="eyebrow">Massage · 60, 75 or 90 minutes</p>
+              <h3>Massage Therapies</h3>
+              <p>Choose your style and your pressure. Sessions are available dry, with oil or with cream.</p>
               <ul class="checks">
-                <li><svg class="icon"><use href="#i-check"/></svg>Jacuzzi soak</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Signature massage</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Steam</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Refreshment</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Deep Tissue</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Swedish</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Aroma</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Balinese</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Thai, dry or oil</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Couple Massage</li>
               </ul>
               <div class="panel-foot">
-                <p class="panel-price"><span>Investment</span>On request</p>
-                <button type="button" class="btn btn-accent" data-book="the Serenity Ritual">Book Appointment</button>
+                <p class="panel-length"><span>Session lengths</span>60 · 75 · 90 min</p>
+                <button type="button" class="btn btn-accent" data-book="a massage">Book Appointment</button>
               </div>
             </div>
           </article>
 
-          <article class="panel" id="panel-radiance" role="tabpanel" aria-labelledby="tab-radiance">
-            <div class="arch arch-panel"><div class="ph tx-grain"><span>Radiance ritual</span><small>1000 × 1200</small></div></div>
+          <article class="panel" id="panel-jacuzzi" role="tabpanel" aria-labelledby="tab-jacuzzi">
+            <div class="arch arch-panel"><div class="ph tx-ripple"><span>Jacuzzi</span><small>1000 × 1200</small></div></div>
             <div class="panel-body">
-              <p class="eyebrow">Extended · 120 minutes</p>
-              <h3>The Radiance Ritual</h3>
-              <p>Our longest visit. A body polish is added so your skin glows long after you leave.</p>
+              <p class="eyebrow">Jacuzzi · 90 or 120 minutes</p>
+              <h3>Jacuzzi Spa</h3>
+              <p>Warm, bubbling water and unhurried time to let the day go.</p>
               <ul class="checks">
-                <li><svg class="icon"><use href="#i-check"/></svg>Jacuzzi soak</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Body polish</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Signature massage</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Steam</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Warm-water soak</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Time to unwind</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>90 minute session</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>120 minute session</li>
               </ul>
               <div class="panel-foot">
-                <p class="panel-price"><span>Investment</span>On request</p>
-                <button type="button" class="btn btn-accent" data-book="the Radiance Ritual">Book Appointment</button>
+                <p class="panel-length"><span>Session lengths</span>90 · 120 min</p>
+                <button type="button" class="btn btn-accent" data-book="a Jacuzzi session">Book Appointment</button>
               </div>
             </div>
           </article>
 
-          <article class="panel" id="panel-hammam" role="tabpanel" aria-labelledby="tab-sultana">
-            <div class="arch arch-panel"><div class="ph tx-flute"><span>Marble ritual</span><small>1000 × 1200</small></div></div>
+          <article class="panel" id="panel-hammam" role="tabpanel" aria-labelledby="tab-hammam">
+            <div class="arch arch-panel"><div class="ph tx-flute"><span>Hammam</span><small>1000 × 1200</small></div></div>
             <div class="panel-body">
-              <p class="eyebrow">Hammam · 90 minutes</p>
-              <h3>The Marble Ritual</h3>
-              <p>A traditional Hammam sequence of heat, water and foam, followed by quiet rest.</p>
+              <p class="eyebrow">Hammam · 90 or 120 minutes</p>
+              <h3>Hammam Bath</h3>
+              <p>Warmth, steam and a thorough cleanse in the traditional Hammam style.</p>
               <ul class="checks">
-                <li><svg class="icon"><use href="#i-check"/></svg>Hammam wash</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Full-body scrub</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Steam</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Relaxation time</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Warm steam</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>Thorough cleanse</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>90 minute session</li>
+                <li><svg class="icon"><use href="#i-check"/></svg>120 minute session</li>
               </ul>
               <div class="panel-foot">
-                <p class="panel-price"><span>Investment</span>On request</p>
-                <button type="button" class="btn btn-accent" data-book="the Marble Ritual">Book Appointment</button>
-              </div>
-            </div>
-          </article>
-
-          <article class="panel" id="panel-together" role="tabpanel" aria-labelledby="tab-together">
-            <div class="arch arch-panel"><div class="ph tx-orbs"><span>Together ritual</span><small>1000 × 1200</small></div></div>
-            <div class="panel-body">
-              <p class="eyebrow">For two · 90 minutes</p>
-              <h3>The Together Ritual</h3>
-              <p>Side by side from start to finish, in a suite that is yours alone.</p>
-              <ul class="checks">
-                <li><svg class="icon"><use href="#i-check"/></svg>Jacuzzi for two</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Side-by-side massage</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Steam</li>
-                <li><svg class="icon"><use href="#i-check"/></svg>Refreshments</li>
-              </ul>
-              <div class="panel-foot">
-                <p class="panel-price"><span>Investment</span>On request</p>
-                <button type="button" class="btn btn-accent" data-book="the Together Ritual">Book Appointment</button>
+                <p class="panel-length"><span>Session lengths</span>90 · 120 min</p>
+                <button type="button" class="btn btn-accent" data-book="a Hammam session">Book Appointment</button>
               </div>
             </div>
           </article>
@@ -267,7 +266,6 @@
       </div>
     </section>
 
-    <!-- ============ GALLERY ============ -->
     <section class="section" id="gallery">
       <div class="container">
         <header class="section-head split" data-reveal>
@@ -282,18 +280,16 @@
         </header>
       </div>
 
-      <!-- IMAGE PLACEHOLDERS: replace each .ph with <img src="assets/img/gallery-1.jpg" alt="..." loading="lazy"> -->
       <ul class="carousel" data-carousel tabindex="0" aria-label="Photo gallery">
         <li><figure><div class="shot"><div class="ph tx-flute"><span>Reception</span><small>900 × 1100</small></div></div><figcaption>The welcome</figcaption></figure></li>
         <li><figure><div class="shot"><div class="ph tx-dunes"><span>Lounge</span><small>900 × 1100</small></div></div><figcaption>The lounge</figcaption></figure></li>
         <li><figure><div class="shot"><div class="ph tx-cloud"><span>Hammam room</span><small>900 × 1100</small></div></div><figcaption>The Hammam</figcaption></figure></li>
-        <li><figure><div class="shot"><div class="ph tx-ripple"><span>Jacuzzi suite</span><small>900 × 1100</small></div></div><figcaption>The water suite</figcaption></figure></li>
+        <li><figure><div class="shot"><div class="ph tx-ripple"><span>Jacuzzi suite</span><small>900 × 1100</small></div></div><figcaption>The Jacuzzi</figcaption></figure></li>
         <li><figure><div class="shot"><div class="ph tx-grain"><span>Therapy room</span><small>900 × 1100</small></div></div><figcaption>The treatment room</figcaption></figure></li>
-        <li><figure><div class="shot"><div class="ph tx-orbs"><span>Couples suite</span><small>900 × 1100</small></div></div><figcaption>The suite for two</figcaption></figure></li>
+        <li><figure><div class="shot"><div class="ph tx-orbs"><span>Couples suite</span><small>900 × 1100</small></div></div><figcaption>The room for two</figcaption></figure></li>
       </ul>
     </section>
 
-    <!-- ============ REVIEWS ============ -->
     <section class="section section-tint reviews" id="reviews">
       <div class="container">
         <header class="section-head center" data-reveal>
@@ -306,7 +302,6 @@
           <p>Average from [number] reviews.</p>
         </header>
 
-        <!-- Add only genuine reviews from real guests -->
         <ul class="review-grid">
           <li data-reveal><blockquote><p>Guest review will appear here. Two or three lines about the visit, in the guest's own words.</p><footer>Guest name · Source</footer></blockquote></li>
           <li data-reveal><blockquote><p>Guest review will appear here. Two or three lines about the visit, in the guest's own words.</p><footer>Guest name · Source</footer></blockquote></li>
@@ -320,7 +315,6 @@
       </svg>
     </section>
 
-    <!-- ============ HOW BOOKING WORKS ============ -->
     <section class="section steps-section">
       <div class="container">
         <header class="section-head center" data-reveal>
@@ -331,7 +325,7 @@
         <ol class="steps">
           <li data-reveal><span class="numeral">I</span><h3>Call or message</h3><p>Tell us the therapy you have in mind and the day you prefer.</p></li>
           <li data-reveal><span class="numeral">II</span><h3>Confirm your time</h3><p>We confirm availability and what is included before you set out.</p></li>
-          <li data-reveal><span class="numeral">III</span><h3>Arrive and unwind</h3><p>Come a few minutes early. Your suite will be ready.</p></li>
+          <li data-reveal><span class="numeral">III</span><h3>Arrive and unwind</h3><p>Come a few minutes early so your session can begin on time.</p></li>
         </ol>
 
         <div class="center" data-reveal>
@@ -341,7 +335,6 @@
       </div>
     </section>
 
-    <!-- ============ VISIT ============ -->
     <section class="section section-tint visit" id="visit">
       <div class="container">
         <header class="section-head" data-reveal>
@@ -353,13 +346,12 @@
           <div class="visit-info" data-reveal>
             <address>[Floor, building number],<br>[Street name], [Landmark],<br>[Area], [City] [PIN code]</address>
             <ul>
-              <li><svg class="icon"><use href="#i-clock"/></svg><p><strong data-hours>10 AM – 10 PM</strong><span>Every day of the week</span></p></li>
+              <li><svg class="icon"><use href="#i-clock"/></svg><p><strong data-hours>[Opening hours]</strong><span>Open days and times</span></p></li>
               <li><svg class="icon"><use href="#i-phone"/></svg><p><strong data-phone-text>+91 00000 00000</strong><span>Calls and WhatsApp</span></p></li>
             </ul>
             <button type="button" class="btn btn-dark" data-book>Book Appointment</button>
           </div>
 
-          <!-- MAP PLACEHOLDER: a static map image is safer than an embedded third-party map -->
           <div class="map" data-reveal><div class="ph tx-contour"><span>Location map</span><small>1200 × 800</small></div></div>
         </div>
 
@@ -377,7 +369,6 @@
       </div>
     </section>
 
-    <!-- ============ FAQ ============ -->
     <section class="section" id="faq">
       <div class="container narrow">
         <header class="section-head center" data-reveal>
@@ -388,20 +379,19 @@
         <div class="faq">
           <details name="faq"><summary>How do I book an appointment?</summary><p>Tap any Book Appointment button, then choose to call us or send a WhatsApp message.</p></details>
           <details name="faq"><summary>Where are you located?</summary><p>[Full address and nearest landmark.]</p></details>
-          <details name="faq"><summary>What are your opening hours?</summary><p>We are open <span data-hours>10 AM – 10 PM</span>, every day.</p></details>
-          <details name="faq"><summary>How much does a visit cost?</summary><p>Therapies start from ₹ [amount]. Rituals are priced on request.</p></details>
-          <details name="faq"><summary>Do I need to book in advance?</summary><p>We recommend it, especially for evenings, weekends and couples suites.</p></details>
-          <details name="faq"><summary>What should I bring?</summary><p>[List what is provided and what guests should bring.]</p></details>
-          <details name="faq"><summary>Can I visit as a couple?</summary><p>Yes. Choose the Couples Retreat or the Together Ritual when you book.</p></details>
-          <details name="faq"><summary>What is your cancellation policy?</summary><p>[Cancellation and rescheduling terms.]</p></details>
+          <details name="faq"><summary>What are your opening hours?</summary><p>[Opening days and hours.]</p></details>
+          <details name="faq"><summary>Which massage styles do you offer?</summary><p>Deep Tissue, Swedish, Aroma, Balinese and Thai, which is offered dry or with oil. Couple Massage is available too.</p></details>
+          <details name="faq"><summary>How long are the sessions?</summary><p>Massages are 60, 75 or 90 minutes. Jacuzzi and Hammam sessions are 90 or 120 minutes.</p></details>
+          <details name="faq"><summary>Do you offer memberships?</summary><p>Yes. Ask us for the current membership plans when you book.</p></details>
+          <details name="faq"><summary>Can I visit as a couple?</summary><p>Yes. Choose Couple Massage when you book.</p></details>
+          <details name="faq"><summary>Do I need to book in advance?</summary><p>We recommend it, especially for evenings and weekends.</p></details>
         </div>
       </div>
     </section>
 
-    <!-- ============ CLOSING CALL TO ACTION ============ -->
     <section class="cta">
       <div class="container cta-inner" data-reveal>
-        <svg class="icon icon-lg"><use href="#i-lotus"/></svg>
+        <svg class="icon icon-lg" aria-hidden="true"><use href="#i-lotus"/></svg>
         <h2>Give yourself <span class="accent">an hour that is yours.</span></h2>
         <p>Speak with us and reserve your time.</p>
         <button type="button" class="btn btn-accent btn-lg" data-book>Book Appointment</button>
@@ -410,18 +400,20 @@
     </section>
   </main>
 
-  <!-- ============ FOOTER ============ -->
   <footer class="site-footer">
     <div class="container footer-grid">
       <div>
-        <p class="brand-name">Your Spa Name</p>
-        <p class="tagline">[Your tagline goes here]</p>
+        <a class="brand footer-brand" href="#top">
+          <img class="brand-mark" src="assets/images/logo-emblem.png" alt="" width="60" height="43">
+          <span class="brand-name">Japanese Asian Spa</span>
+        </a>
+        <p class="tagline">[Tagline]</p>
       </div>
       <div>
         <h2>Explore</h2>
         <ul>
           <li><a href="#therapies">Therapies</a></li>
-          <li><a href="#rituals">Signature rituals</a></li>
+          <li><a href="#sessions">Sessions</a></li>
           <li><a href="#gallery">Gallery</a></li>
           <li><a href="#faq">Questions</a></li>
         </ul>
@@ -429,7 +421,7 @@
       <div>
         <h2>Visit</h2>
         <p>[Street name], [Area]<br>[City] [PIN code]</p>
-        <p data-hours>10 AM – 10 PM</p>
+        <p data-hours>[Opening hours]</p>
       </div>
       <div>
         <h2>Reserve</h2>
@@ -438,21 +430,19 @@
       </div>
     </div>
     <div class="container footer-base">
-      <p>© <span data-year>2026</span> Your Spa Name. All rights reserved.</p>
+      <p>© <span data-year>2026</span> Japanese Asian Spa. All rights reserved.</p>
       <p>This website uses no cookies, forms or trackers.</p>
     </div>
   </footer>
 
-  <!-- Mobile booking bar -->
   <div class="mobile-bar">
     <button type="button" class="btn btn-accent" data-book>Book Appointment</button>
   </div>
 
-  <!-- Booking chooser: the only place that leads off the page -->
   <dialog class="booking" data-booking aria-labelledby="booking-title">
     <div class="booking-box" tabindex="-1" autofocus>
       <button type="button" class="booking-close" data-close aria-label="Close"><svg class="icon"><use href="#i-close"/></svg></button>
-      <svg class="icon icon-lg"><use href="#i-lotus"/></svg>
+      <svg class="icon icon-lg" aria-hidden="true"><use href="#i-lotus"/></svg>
       <h2 id="booking-title">Book an appointment</h2>
       <p data-booking-service>How would you like to reach us?</p>
       <a class="choice" data-call href="#">

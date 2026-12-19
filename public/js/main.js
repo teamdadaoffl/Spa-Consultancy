@@ -1,4 +1,3 @@
-/* Site behaviour. Text is only ever set with textContent, never innerHTML. */
 (() => {
   "use strict";
 
@@ -9,12 +8,12 @@
 
   setText("[data-year]", String(new Date().getFullYear()));
 
-  /* ---------- Opening hours ---------- */
   const formatHour = (h) => `${h % 12 || 12} ${h % 24 < 12 ? "AM" : "PM"}`;
   const { opensAt, closesAt, timeZone } = config;
 
   if (Number.isInteger(opensAt) && Number.isInteger(closesAt)) {
     setText("[data-hours]", `${formatHour(opensAt)} – ${formatHour(closesAt)}`);
+    $("[data-status]").hidden = false;
 
     const updateStatus = () => {
       const hour = Number(new Intl.DateTimeFormat("en-GB", { hour: "2-digit", hourCycle: "h23", timeZone }).format(new Date()));
@@ -26,23 +25,20 @@
     setInterval(updateStatus, 60000);
   }
 
-  /* ---------- Booking: phone or WhatsApp ---------- */
   const dialog = $("[data-booking]");
   const callLink = $("[data-call]");
   const chatLink = $("[data-whatsapp]");
 
-  // Keep digits only, so nothing unexpected can end up inside a link
   const digits = (value) => String(value || "").replace(/\D/g, "");
   const isNumber = (value) => /^\d{8,15}$/.test(value);
   const phone = digits(config.phone);
   const whatsapp = digits(config.whatsapp);
 
   if (isNumber(phone)) setText("[data-phone-text]", String(config.phone));
-  $("[data-placeholder-note]").hidden = !/0{8}/.test(phone + " " + whatsapp);
+  $("[data-placeholder-note]").hidden = !/0{8}/.test(`${phone} ${whatsapp}`);
 
   const openBooking = (service) => {
-    const message = String(config.whatsappMessage || "")
-      .replace("{service}", service ? ` for ${service}` : "");
+    const message = String(config.whatsappMessage || "").replace("{service}", service ? ` for ${service}` : "");
 
     callLink.hidden = !isNumber(phone);
     chatLink.hidden = !isNumber(whatsapp);
@@ -50,12 +46,12 @@
     if (isNumber(whatsapp)) chatLink.href = `https://wa.me/${whatsapp}?text=${encodeURIComponent(message)}`;
 
     setText("[data-booking-service]", service ? `For ${service}. How would you like to reach us?` : "How would you like to reach us?");
-    if (typeof dialog.showModal !== "function") { // very old iPhones: go straight to the call
+    if (typeof dialog.showModal !== "function") {
       window.location.href = `tel:+${phone}`;
       return;
     }
     dialog.showModal();
-    document.documentElement.classList.add("is-locked"); // stop the page scrolling behind
+    document.documentElement.classList.add("is-locked");
   };
 
   dialog.addEventListener("close", () => document.documentElement.classList.remove("is-locked"));
@@ -66,24 +62,21 @@
   });
 
   dialog.addEventListener("click", (event) => {
-    // Close on the backdrop, the close button, or once a choice has been made
-    // The short delay lets iOS follow the call or WhatsApp link before the dialog disappears
     if (event.target === dialog || event.target.closest("[data-close]")) dialog.close();
     else if (event.target.closest(".choice")) setTimeout(() => dialog.close(), 300);
   });
 
-  /* ---------- Header and mobile menu ---------- */
   const header = $("[data-header]");
   const toggle = $("[data-menu-toggle]");
   const nav = $("#site-nav");
 
+  const updateHeader = () => {
+    header.classList.toggle("is-solid", window.scrollY > 20 || nav.classList.contains("is-open"));
+  };
   const setMenu = (open) => {
     nav.classList.toggle("is-open", open);
     toggle.setAttribute("aria-expanded", String(open));
     updateHeader();
-  };
-  const updateHeader = () => {
-    header.classList.toggle("is-solid", window.scrollY > 20 || nav.classList.contains("is-open"));
   };
 
   toggle.addEventListener("click", () => setMenu(toggle.getAttribute("aria-expanded") !== "true"));
@@ -97,7 +90,6 @@
   window.addEventListener("scroll", updateHeader, { passive: true });
   updateHeader();
 
-  /* ---------- Ritual tabs ---------- */
   const tabRoot = $("[data-tabs]");
   const tabs = $$('[role="tab"]', tabRoot);
 
@@ -129,7 +121,6 @@
     });
   });
 
-  /* ---------- Gallery carousel ---------- */
   const carousel = $("[data-carousel]");
   const arrows = $$("[data-slide]");
 
@@ -150,7 +141,6 @@
   window.addEventListener("resize", updateArrows);
   updateArrows();
 
-  /* ---------- One FAQ open at a time (for browsers without details[name]) ---------- */
   const questions = $$(".faq details");
   questions.forEach((item) => {
     item.addEventListener("toggle", () => {
@@ -158,7 +148,6 @@
     });
   });
 
-  /* ---------- Gentle reveal on scroll ---------- */
   if ("IntersectionObserver" in window && !window.matchMedia("(prefers-reduced-motion: reduce)").matches) {
     const observer = new IntersectionObserver((entries) => {
       entries.forEach((entry) => {

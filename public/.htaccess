@@ -1,8 +1,6 @@
-# Apache / cPanel hosting
 Options -Indexes
 
-# Do not serve project notes or host config files
-<FilesMatch "\.(md|json)$|^_headers$|^seo words\.txt$">
+<FilesMatch "^_headers$">
   Require all denied
 </FilesMatch>
 
@@ -16,10 +14,3 @@ Options -Indexes
   Header always set Cross-Origin-Opener-Policy "same-origin"
   Header always set Cross-Origin-Resource-Policy "same-origin"
 </IfModule>
-
-# Force HTTPS. Turn on once your SSL certificate is active.
-# <IfModule mod_rewrite.c>
-#   RewriteEngine On
-#   RewriteCond %{HTTPS} off
-#   RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
-# </IfModule>
