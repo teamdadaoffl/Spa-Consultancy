@@ -11,13 +11,15 @@ public/                  everything that goes on the live website
   js/config.js           phone, WhatsApp number and opening hours
   js/main.js             page behaviour
   assets/
-    images/              logo
+    images/              logo, hero, therapies/, sessions/ and gallery/ photos (all square)
+    fonts/               heading font (Marck Script) and its licence
     icons/               browser and phone home-screen icons
     textures/            background textures
   _headers               security headers for Netlify and Cloudflare Pages
   .htaccess              security headers for Apache and cPanel
 docs/                    working notes, not published
   seo words.txt          keyword list for SEO
+  image-credits.md       where each photo and the heading font came from
 vercel.json              security headers and publish folder for Vercel
 ```
 
@@ -34,8 +36,11 @@ Open `public/index.html` in a browser, or serve the `public` folder with any sta
 | WhatsApp message | `whatsappMessage` in `public/js/config.js`. `{service}` is replaced with the chosen therapy |
 | Address, area, city, tagline | Search `public/index.html` for text in `[square brackets]` |
 | Reviews | Search `public/index.html` for `Guest review` |
-| Photos and map | Put files in `public/assets/images/`, then replace each `<div class="ph …">` with an `<img>` that has `alt` text |
+| Photos | Replace the files in `public/assets/images/` with the spa's own photos. Keep the same file names and make them square (1:1), at least 800 × 800. Update the `alt` text in `public/index.html` to match |
+| Map | Replace the `Location map` block in `public/index.html` |
 | Colours and fonts | Top of `public/css/styles.css` |
+
+The photos in the project are free stock images used as stand-ins. Replace them with the spa's own photos before launch.
 
 Prices are not shown yet.
 

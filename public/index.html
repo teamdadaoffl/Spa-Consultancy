@@ -11,6 +11,7 @@
   <meta name="description" content="Deep Tissue, Swedish, Aroma and Balinese massage, Thai therapy, Hammam and Jacuzzi at Japanese Asian Spa, [Area], [City]. Book by phone or WhatsApp.">
   <link rel="icon" type="image/png" sizes="64x64" href="assets/icons/favicon.png">
   <link rel="apple-touch-icon" href="assets/icons/apple-touch-icon.png">
+  <link rel="preload" href="assets/fonts/marck-script.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="css/styles.css">
   <script src="js/config.js" defer></script>
   <script src="js/main.js" defer></script>
@@ -36,7 +37,7 @@
     <div class="container header-inner">
       <a class="brand" href="#top">
         <img class="brand-mark" src="assets/images/logo-emblem.png" alt="" width="60" height="43">
-        <span class="brand-name">Japanese Asian Spa</span>
+        <span class="brand-name"><span>Japanese</span> <span>Asian Spa</span></span>
       </a>
 
       <nav class="site-nav" id="site-nav" aria-label="Main">
@@ -77,8 +78,8 @@
         </div>
 
         <div class="hero-art">
-          <div class="arch arch-hero">
-            <div class="ph tx-sunset"><span>Hero photo</span><small>1200 × 1500</small></div>
+          <div class="frame frame-hero">
+            <img src="assets/images/hero.jpg" width="1000" height="1000" alt="A calm treatment room with a vaulted arch and soft white light" fetchpriority="high" decoding="async">
           </div>
           <div class="float-card">
             <span>Sessions from</span>
@@ -104,63 +105,63 @@
 
         <ul class="therapy-grid">
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-grain"><span>Deep Tissue</span><small>800 × 880</small></div></div>
+            <div class="frame frame-card"><img src="assets/images/therapies/deep-tissue.jpg" width="800" height="800" alt="A therapist's hands pressing along a client's back" loading="lazy" decoding="async"></div>
             <h3>Deep Tissue Massage</h3>
             <p>Firm, focused pressure that works into tight, tired muscles.</p>
             <p class="meta">60 · 75 · 90 min</p>
             <button type="button" class="link-btn" data-book="Deep Tissue Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-dunes"><span>Swedish</span><small>800 × 880</small></div></div>
+            <div class="frame frame-card"><img src="assets/images/therapies/swedish.jpg" width="800" height="800" alt="A therapist holding a small bowl of warm oil over a client's back" loading="lazy" decoding="async"></div>
             <h3>Swedish Massage</h3>
             <p>Long, flowing strokes for deep relaxation and an easy mind.</p>
             <p class="meta">60 · 75 · 90 min</p>
             <button type="button" class="link-btn" data-book="Swedish Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-cloud"><span>Aroma</span><small>800 × 880</small></div></div>
+            <div class="frame frame-card"><img src="assets/images/therapies/aroma.jpg" width="800" height="800" alt="Candles, essential oil bottles and a carved lantern on a wooden shelf" loading="lazy" decoding="async"></div>
             <h3>Aroma Massage</h3>
             <p>Gentle, unhurried massage with fragrant oils to calm the senses.</p>
             <p class="meta">60 · 75 · 90 min</p>
             <button type="button" class="link-btn" data-book="Aroma Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-contour"><span>Balinese</span><small>800 × 880</small></div></div>
+            <div class="frame frame-card"><img src="assets/images/therapies/balinese.jpg" width="800" height="800" alt="A bowl of frangipani flowers and dark stones on a wooden stand" loading="lazy" decoding="async"></div>
             <h3>Balinese Massage</h3>
             <p>Rhythmic kneading and stretching in the traditional Balinese style.</p>
             <p class="meta">60 · 75 · 90 min</p>
             <button type="button" class="link-btn" data-book="Balinese Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-sunset"><span>Thai</span><small>800 × 880</small></div></div>
+            <div class="frame frame-card"><img src="assets/images/therapies/thai.jpg" width="800" height="800" alt="A therapist using a wooden roller on a client's back" loading="lazy" decoding="async"></div>
             <h3>Thai Massage</h3>
             <p>Stretching and pressure work, offered dry or with oil.</p>
             <p class="meta">60 · 75 · 90 min</p>
             <button type="button" class="link-btn" data-book="Thai Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-orbs"><span>Couples</span><small>800 × 880</small></div></div>
+            <div class="frame frame-card"><img src="assets/images/therapies/couples.jpg" width="800" height="800" alt="Two massage tables in a warmly lit room with golden arches" loading="lazy" decoding="async"></div>
             <h3>Couple Massage</h3>
             <p>Side by side, so you can unwind together.</p>
             <p class="meta">For two</p>
             <button type="button" class="link-btn" data-book="Couple Massage">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-flute"><span>Hammam</span><small>800 × 880</small></div></div>
+            <div class="frame frame-card"><img src="assets/images/therapies/hammam.jpg" width="800" height="800" alt="A golden tiled hammam chamber with heated marble benches" loading="lazy" decoding="async"></div>
             <h3>Hammam Bath</h3>
             <p>Warmth, steam and a thorough cleanse in the traditional Hammam style.</p>
             <p class="meta">90 · 120 min</p>
             <button type="button" class="link-btn" data-book="Hammam Bath">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-speckle"><span>Body scrub</span><small>800 × 880</small></div></div>
+            <div class="frame frame-card"><img src="assets/images/therapies/body-scrub.jpg" width="800" height="800" alt="A jar of sugar body scrub with cotton pads on a speckled tray" loading="lazy" decoding="async"></div>
             <h3>Body Scrub &amp; Gel Cream</h3>
             <p>Gentle exfoliation, finished with a soothing gel cream.</p>
             <p class="meta">Skin care</p>
             <button type="button" class="link-btn" data-book="Body Scrub and Gel Cream">Book Appointment</button>
           </li>
           <li class="therapy" data-reveal>
-            <div class="arch arch-card"><div class="ph tx-ripple"><span>Jacuzzi</span><small>800 × 880</small></div></div>
+            <div class="frame frame-card"><img src="assets/images/therapies/jacuzzi.jpg" width="800" height="800" alt="A jacuzzi on a wooden deck overlooking hills at sunset" loading="lazy" decoding="async"></div>
             <h3>Jacuzzi Spa</h3>
             <p>Warm, bubbling water and time to let the day go.</p>
             <p class="meta">90 · 120 min</p>
@@ -205,7 +206,7 @@
           </div>
 
           <article class="panel" id="panel-massage" role="tabpanel" aria-labelledby="tab-massage">
-            <div class="arch arch-panel"><div class="ph tx-grain"><span>Massage</span><small>1000 × 1200</small></div></div>
+            <div class="frame frame-panel"><img src="assets/images/sessions/massage.jpg" width="880" height="880" alt="A therapist's hands working across a client's back" loading="lazy" decoding="async"></div>
             <div class="panel-body">
               <p class="eyebrow">Massage · 60, 75 or 90 minutes</p>
               <h3>Massage Therapies</h3>
@@ -226,7 +227,7 @@
           </article>
 
           <article class="panel" id="panel-jacuzzi" role="tabpanel" aria-labelledby="tab-jacuzzi">
-            <div class="arch arch-panel"><div class="ph tx-ripple"><span>Jacuzzi</span><small>1000 × 1200</small></div></div>
+            <div class="frame frame-panel"><img src="assets/images/sessions/jacuzzi.jpg" width="880" height="880" alt="A guest relaxing in a white tub beside a calm lake" loading="lazy" decoding="async"></div>
             <div class="panel-body">
               <p class="eyebrow">Jacuzzi · 90 or 120 minutes</p>
               <h3>Jacuzzi Spa</h3>
@@ -245,7 +246,7 @@
           </article>
 
           <article class="panel" id="panel-hammam" role="tabpanel" aria-labelledby="tab-hammam">
-            <div class="arch arch-panel"><div class="ph tx-flute"><span>Hammam</span><small>1000 × 1200</small></div></div>
+            <div class="frame frame-panel"><img src="assets/images/sessions/hammam.jpg" width="880" height="880" alt="A marble hammam with a heated central platform" loading="lazy" decoding="async"></div>
             <div class="panel-body">
               <p class="eyebrow">Hammam · 90 or 120 minutes</p>
               <h3>Hammam Bath</h3>
@@ -281,12 +282,12 @@
       </div>
 
       <ul class="carousel" data-carousel tabindex="0" aria-label="Photo gallery">
-        <li><figure><div class="shot"><div class="ph tx-flute"><span>Reception</span><small>900 × 1100</small></div></div><figcaption>The welcome</figcaption></figure></li>
-        <li><figure><div class="shot"><div class="ph tx-dunes"><span>Lounge</span><small>900 × 1100</small></div></div><figcaption>The lounge</figcaption></figure></li>
-        <li><figure><div class="shot"><div class="ph tx-cloud"><span>Hammam room</span><small>900 × 1100</small></div></div><figcaption>The Hammam</figcaption></figure></li>
-        <li><figure><div class="shot"><div class="ph tx-ripple"><span>Jacuzzi suite</span><small>900 × 1100</small></div></div><figcaption>The Jacuzzi</figcaption></figure></li>
-        <li><figure><div class="shot"><div class="ph tx-grain"><span>Therapy room</span><small>900 × 1100</small></div></div><figcaption>The treatment room</figcaption></figure></li>
-        <li><figure><div class="shot"><div class="ph tx-orbs"><span>Couples suite</span><small>900 × 1100</small></div></div><figcaption>The room for two</figcaption></figure></li>
+        <li><figure><div class="shot"><img src="assets/images/gallery/lounge.jpg" width="800" height="800" alt="A lounge with reclining loungers, mosaic tiles and a green wall" loading="lazy" decoding="async"></div><figcaption>The lounge</figcaption></figure></li>
+        <li><figure><div class="shot"><img src="assets/images/gallery/hammam.jpg" width="800" height="800" alt="A candle-lit hammam with a heated stone platform" loading="lazy" decoding="async"></div><figcaption>The Hammam</figcaption></figure></li>
+        <li><figure><div class="shot"><img src="assets/images/gallery/treatment-room.jpg" width="800" height="800" alt="A treatment room with a rolled towel and a candle on the massage table" loading="lazy" decoding="async"></div><figcaption>The treatment room</figcaption></figure></li>
+        <li><figure><div class="shot"><img src="assets/images/gallery/quiet-room.jpg" width="800" height="800" alt="A bright quiet room with soft curtains and a treatment bed" loading="lazy" decoding="async"></div><figcaption>The quiet room</figcaption></figure></li>
+        <li><figure><div class="shot"><img src="assets/images/gallery/details.jpg" width="800" height="800" alt="Carved wooden pots and a frangipani flower on a shelf" loading="lazy" decoding="async"></div><figcaption>The details</figcaption></figure></li>
+        <li><figure><div class="shot"><img src="assets/images/gallery/aromas.jpg" width="800" height="800" alt="Lavender, an amber oil bottle and candles" loading="lazy" decoding="async"></div><figcaption>The aromas</figcaption></figure></li>
       </ul>
     </section>
 
@@ -405,7 +406,7 @@
       <div>
         <a class="brand footer-brand" href="#top">
           <img class="brand-mark" src="assets/images/logo-emblem.png" alt="" width="60" height="43">
-          <span class="brand-name">Japanese Asian Spa</span>
+          <span class="brand-name"><span>Japanese</span> <span>Asian Spa</span></span>
         </a>
         <p class="tagline">[Tagline]</p>
       </div>

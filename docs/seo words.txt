@@ -213,8 +213,11 @@ Memberships (if a separate page is made)
   Description: Membership plans for regular guests at Japanese Asian Spa, [Area]. Ask us for the current options.
 
 
-13. IMAGE ALT TEXT (use when real photos are added)
----------------------------------------------------
+13. IMAGE ALT TEXT AND FILE NAMES
+---------------------------------
+The current photos are free stock images. When the spa's own photos replace them, describe what
+is really in the photo and keep the file name descriptive (for example hammam-room.jpg).
+
 Japanese Asian Spa logo
 Reception area at Japanese Asian Spa, [Area]
 Massage room at Japanese Asian Spa in [City]
