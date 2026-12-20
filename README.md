@@ -36,6 +36,7 @@ Open `public/index.html` in a browser, or serve the `public` folder with any sta
 | WhatsApp message | `whatsappMessage` in `public/js/config.js`. `{service}` is replaced with the chosen therapy |
 | Address, area, city, tagline | Search `public/index.html` for text in `[square brackets]` |
 | Reviews | Search `public/index.html` for `Guest review` |
+| Therapy details (the "View details" pop-ups) | Search `public/index.html` for `data-details-dialog`. Each therapy has its own pop-up text. Review the wording with the spa |
 | Photos | Replace the files in `public/assets/images/` with the spa's own photos. Keep the same file names and make them square (1:1), at least 800 × 800. Update the `alt` text in `public/index.html` to match |
 | Map | Replace the `Location map` block in `public/index.html` |
 | Colours and fonts | Top of `public/css/styles.css` |

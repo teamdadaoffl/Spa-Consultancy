@@ -26,6 +26,22 @@
   }
 
   const dialog = $("[data-booking]");
+  const dialogs = $$("dialog");
+
+  const syncLock = () => {
+    document.documentElement.classList.toggle("is-locked", dialogs.some((item) => item.hasAttribute("open")));
+  };
+  const openDialog = (item) => {
+    if (typeof item.showModal === "function") item.showModal();
+    else item.setAttribute("open", "");
+    syncLock();
+  };
+  const closeDialog = (item) => {
+    if (typeof item.close === "function") item.close();
+    else item.removeAttribute("open");
+    syncLock();
+  };
+  dialogs.forEach((item) => item.addEventListener("close", syncLock));
   const callLink = $("[data-call]");
   const chatLink = $("[data-whatsapp]");
 
@@ -50,20 +66,34 @@
       window.location.href = `tel:+${phone}`;
       return;
     }
-    dialog.showModal();
-    document.documentElement.classList.add("is-locked");
+    openDialog(dialog);
   };
 
-  dialog.addEventListener("close", () => document.documentElement.classList.remove("is-locked"));
+  const detailDialogs = $$("[data-details-dialog]");
 
   document.addEventListener("click", (event) => {
+    const more = event.target.closest("[data-details]");
+    if (more) {
+      const target = document.getElementById(more.dataset.details);
+      if (target) openDialog(target);
+      return;
+    }
     const trigger = event.target.closest("[data-book]");
-    if (trigger) openBooking(trigger.dataset.book);
+    if (trigger) {
+      detailDialogs.filter((item) => item.hasAttribute("open")).forEach(closeDialog);
+      openBooking(trigger.dataset.book);
+    }
   });
 
   dialog.addEventListener("click", (event) => {
-    if (event.target === dialog || event.target.closest("[data-close]")) dialog.close();
-    else if (event.target.closest(".choice")) setTimeout(() => dialog.close(), 300);
+    if (event.target === dialog || event.target.closest("[data-close]")) closeDialog(dialog);
+    else if (event.target.closest(".choice")) setTimeout(() => closeDialog(dialog), 300);
+  });
+
+  detailDialogs.forEach((item) => {
+    item.addEventListener("click", (event) => {
+      if (event.target === item || event.target.closest("[data-close]")) closeDialog(item);
+    });
   });
 
   const header = $("[data-header]");

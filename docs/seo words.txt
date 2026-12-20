@@ -1,8 +1,8 @@
 SEO WORDS - JAPANESE ASIAN SPA
 ==============================
-Status: v2. Updated with the spa name, the real therapy list, session lengths and memberships.
+Status: v3. Spa name, real therapy list, session lengths and memberships. The "nearby areas" block was removed from the website, so the nearby-area keywords are gone too.
 
-Still to replace:  [City]  [Area]  [Landmark]  [Nearby Area]
+Still to replace:  [City]  [Area]  [Landmark]
 Still to add later: prices (section 9) and opening hours.
 Do not publish this file. It is a working note and lives outside the public folder.
 
@@ -127,13 +127,13 @@ monthly massage membership
 regular massage plan
 
 
-7. LOCAL KEYWORDS (repeat for each real nearby area)
-----------------------------------------------------
-spa near [Nearby Area]
-massage near [Nearby Area]
-couple massage near [Nearby Area]
-Hammam near [Nearby Area]
-Jacuzzi spa near [Nearby Area]
+7. LOCAL KEYWORDS
+-----------------
+spa near [Landmark]
+massage near [Landmark]
+couple massage near [Landmark]
+Hammam near [Landmark]
+Jacuzzi spa near [Landmark]
 spa open now in [Area]
 spa open on Sunday in [Area]
 late evening spa in [Area]
@@ -231,6 +231,8 @@ Relaxation lounge at Japanese Asian Spa in [City]
 --------------------
 - One main keyword per page: in the title, the main heading and the first paragraph.
 - Use the others naturally in sub-headings and text. Repeating them unnaturally hurts ranking.
+- Each therapy has a "View details" pop-up with its own text in index.html. Work the matching
+  therapy keywords from section 2 into that text, so every therapy has its own keyword-rich copy.
 - Google ignores the "keywords" meta tag, so these belong in visible text and titles.
 - Keep the spa name, address and phone identical on the website, Google Business Profile and directories.
 - Use words like "best", "certified" and ratings only when they are true and can be shown.
