@@ -34,7 +34,7 @@ Open `public/index.html` in a browser, or serve the `public` folder with any sta
 | Phone and WhatsApp numbers | `phone`, `phoneAlt` and `whatsapp` in `public/js/config.js`. The number is also written in `public/index.html` |
 | Opening hours (24-hour time) | `opensAt` and `closesAt` in `public/js/config.js`. Leave them as `null` to hide the "open now" badge |
 | WhatsApp message | `whatsappMessage` in `public/js/config.js`. `{service}` is replaced with the chosen therapy |
-| Tagline and other missing text | Search `public/index.html` for text in `[square brackets]` |
+| Other missing text | Search `public/index.html` for text in `[square brackets]` |
 | Address | Search `public/index.html` for `T-Block` |
 | Reviews | Search `public/index.html` for `Guest review` |
 | Therapy details (the "View details" pop-ups) | Search `public/index.html` for `data-details-dialog`. Each therapy has its own pop-up text. Review the wording with the spa |
