@@ -39,7 +39,7 @@ Open `public/index.html` in a browser, or serve the `public` folder with any sta
 | Reviews | Search `public/index.html` for `Guest review` |
 | Therapy details (the "View details" pop-ups) | Search `public/index.html` for `data-details-dialog`. Each therapy has its own pop-up text. Review the wording with the spa |
 | Photos | Replace the files in `public/assets/images/` with the spa's own photos. Keep the same file names and make them square (1:1), at least 800 × 800. Update the `alt` text in `public/index.html` to match |
-| Map | `public/assets/images/map.svg`, drawn from OpenStreetMap data. The pin and the Google Maps link behind the map come from the location the spa shared. Keep the OpenStreetMap credit under the map |
+| Map | The Google Maps frame and links in the `visit` section of `public/index.html`. The pin is set by the coordinates in those addresses |
 | Colours and fonts | Top of `public/css/styles.css` |
 
 The hero, gallery, Couple Massage, Balinese and massage session photos are the spa's own. The other therapy and session photos are free stock images used as stand-ins.
@@ -50,5 +50,5 @@ Prices are not shown yet.
 
 - Publish the `public` folder on a host with HTTPS. Set the publish or output folder to `public`.
 - Security headers are included for Netlify and Cloudflare Pages (`_headers`), Vercel (`vercel.json`) and Apache (`.htaccess`).
-- The security policy blocks anything loaded from another site. If you add an embedded map, analytics or fonts from another service, the policy must allow it.
+- The security policy blocks anything loaded from another site, except the Google Maps frame in the Visit section. That frame is from Google and may set cookies. If you add analytics or fonts from another service, the policy must allow them too.
 - On Apache, redirect HTTP to HTTPS once the certificate is active.

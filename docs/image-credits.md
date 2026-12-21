@@ -30,11 +30,6 @@ on the live site.
 
 Each photo was cropped to a square and saved as an optimised JPEG with its metadata removed.
 
-## Location map
-
-`map.svg` was drawn for this site from OpenStreetMap data, © OpenStreetMap contributors, available under the
-Open Database Licence (`https://www.openstreetmap.org/copyright`). Keep the credit line under the map.
-
 ## Logo
 
 `logo-emblem.png` and the icons come from the logo files supplied by the spa.

@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
   <meta charset="utf-8">
-  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; frame-src https://www.google.com; font-src 'self'; base-uri 'none'; form-action 'none'; require-trusted-types-for 'script'; trusted-types 'none'">
   <meta name="referrer" content="no-referrer">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="theme-color" content="#0a1c18">
@@ -391,28 +391,30 @@
 
     <section class="section section-tint visit" id="visit">
       <div class="container">
-        <header class="section-head" data-reveal>
-          <p class="eyebrow">Visit us</p>
+        <header class="section-head center" data-reveal>
+          <p class="eyebrow">Spa location</p>
           <h2>Find us in Anna Nagar</h2>
+          <address>4th Floor, T-Block No. 90, 1st Street, 5th Main Road, Anna Nagar, Chennai 600040</address>
         </header>
 
-        <div class="visit-grid">
-          <div class="visit-info" data-reveal>
-            <address>4th Floor, T-Block No. 90,<br>1st Street, 5th Main Road,<br>Anna Nagar, Chennai 600040</address>
-            <ul>
-              <li><svg class="icon"><use href="#i-clock"/></svg><p><strong data-hours>[Opening hours]</strong><span>Open days and times</span></p></li>
-              <li><svg class="icon"><use href="#i-phone"/></svg><p><strong data-phone-text>+91 90478 99499</strong><strong data-phone-alt-text>+91 89256 87999</strong><span>Phone and WhatsApp</span></p></li>
-            </ul>
-            <button type="button" class="btn btn-dark" data-book>Book Appointment</button>
+        <div class="map-frame" data-reveal>
+          <iframe title="Japanese Asian Spa on Google Maps" src="https://www.google.com/maps?q=13.0855892,80.2207552&amp;z=17&amp;hl=en&amp;output=embed" loading="lazy" referrerpolicy="no-referrer" sandbox="allow-scripts allow-same-origin allow-popups allow-popups-to-escape-sandbox"></iframe>
+          <div class="map-card">
+            <strong>Japanese Asian Spa</strong>
+            <p>4th Floor, T-Block No. 90, 1st Street, 5th Main Road, Anna Nagar, Chennai 600040</p>
+            <div class="map-actions">
+              <a class="btn btn-dark btn-sm" href="https://maps.app.goo.gl/TNostsjyat9kBs9Q8" target="_blank" rel="noopener noreferrer">Open in Maps</a>
+              <a class="btn btn-line btn-sm" href="https://www.google.com/maps/dir/?api=1&amp;destination=13.0855892,80.2207552" target="_blank" rel="noopener noreferrer">Directions</a>
+            </div>
           </div>
-
-          <figure class="map" data-reveal>
-            <a href="https://maps.app.goo.gl/TNostsjyat9kBs9Q8" target="_blank" rel="noopener noreferrer">
-              <img src="assets/images/map.svg" width="1000" height="1000" alt="Open in Google Maps: Japanese Asian Spa on 1st Street, Anna Nagar East, near Anna Nagar East metro station" loading="lazy" decoding="async">
-            </a>
-            <figcaption>Tap the map for directions. Map data © OpenStreetMap contributors</figcaption>
-          </figure>
         </div>
+        <p class="map-link" data-reveal><a href="https://maps.app.goo.gl/TNostsjyat9kBs9Q8" target="_blank" rel="noopener noreferrer">Open in Google Maps</a></p>
+
+        <ul class="visit-contacts" data-reveal>
+          <li><svg class="icon"><use href="#i-clock"/></svg><p><strong data-hours>[Opening hours]</strong><span>Open days and times</span></p></li>
+          <li><svg class="icon"><use href="#i-phone"/></svg><p><strong data-phone-text>+91 90478 99499</strong><strong data-phone-alt-text>+91 89256 87999</strong><span>Phone and WhatsApp</span></p></li>
+          <li><button type="button" class="btn btn-dark" data-book>Book Appointment</button></li>
+        </ul>
       </div>
     </section>
 
@@ -478,7 +480,7 @@
     </div>
     <div class="container footer-base">
       <p>© <span data-year>2026</span> Japanese Asian Spa. All rights reserved.</p>
-      <p>This website uses no cookies, forms or trackers.</p>
+      <p>No forms or trackers of our own. The map is from Google and may use cookies.</p>
     </div>
   </footer>
 
