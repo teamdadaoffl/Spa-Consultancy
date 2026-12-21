@@ -9,16 +9,20 @@
   setText("[data-year]", String(new Date().getFullYear()));
 
   const formatHour = (h) => `${h % 12 || 12} ${h % 24 < 12 ? "AM" : "PM"}`;
-  const { opensAt, closesAt, timeZone } = config;
+  const { opensAt, closesAt, weekendClosesAt, timeZone } = config;
 
   if (Number.isInteger(opensAt) && Number.isInteger(closesAt)) {
-    setText("[data-hours]", `${formatHour(opensAt)} – ${formatHour(closesAt)}`);
+    const clock = new Intl.DateTimeFormat("en-GB", { weekday: "short", hour: "2-digit", hourCycle: "h23", timeZone });
     $("[data-status]").hidden = false;
 
     const updateStatus = () => {
-      const hour = Number(new Intl.DateTimeFormat("en-GB", { hour: "2-digit", hourCycle: "h23", timeZone }).format(new Date()));
-      const open = hour >= opensAt && hour < closesAt;
-      setText("[data-open-status]", open ? `Open now · until ${formatHour(closesAt)}` : `Closed now · opens ${formatHour(opensAt)}`);
+      const parts = clock.formatToParts(new Date());
+      const part = (type) => parts.find((item) => item.type === type).value;
+      const weekend = part("weekday") === "Sat" || part("weekday") === "Sun";
+      const closes = weekend && Number.isInteger(weekendClosesAt) ? weekendClosesAt : closesAt;
+      const hour = Number(part("hour"));
+      const open = hour >= opensAt && hour < closes;
+      setText("[data-open-status]", open ? `Open now · until ${formatHour(closes)}` : `Closed now · opens ${formatHour(opensAt)}`);
       $("[data-status-dot]").classList.toggle("is-open", open);
     };
     updateStatus();

@@ -32,7 +32,7 @@ Open `public/index.html` in a browser, or serve the `public` folder with any sta
 | What | Where |
 |---|---|
 | Phone and WhatsApp numbers | `phone`, `phoneAlt` and `whatsapp` in `public/js/config.js`. The number is also written in `public/index.html` |
-| Opening hours (24-hour time) | `opensAt` and `closesAt` in `public/js/config.js`. Leave them as `null` to hide the "open now" badge |
+| Opening hours (24-hour time) | `opensAt`, `closesAt` and `weekendClosesAt` (Saturday and Sunday) in `public/js/config.js` drive the "open now" badge. The hours are also written in `public/index.html` |
 | WhatsApp message | `whatsappMessage` in `public/js/config.js`. `{service}` is replaced with the chosen therapy |
 | Other missing text | Search `public/index.html` for text in `[square brackets]` |
 | Address | Search `public/index.html` for `T-Block` |

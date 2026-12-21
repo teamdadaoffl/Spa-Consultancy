@@ -1,9 +1,9 @@
 SEO WORDS - JAPANESE ASIAN SPA
 ==============================
-Status: v6. Real address and phone numbers added. Area is Anna Nagar, city is Chennai.
+Status: v7. Opening hours, address and phone numbers added. Area is Anna Nagar, city is Chennai.
 
 The landmark used below, Anna Nagar East metro, comes from the map location.
-Still to add later: prices (section 9) and opening hours.
+Still to add later: prices (section 9).
 Do not publish this file. It is a working note and lives outside the public folder.
 
 
@@ -14,6 +14,8 @@ Japanese Asian Spa
 +91 90478 99499
 +91 89256 87999
 Google Maps: https://maps.app.goo.gl/TNostsjyat9kBs9Q8
+Monday to Friday: 10:00 AM to 9:00 PM
+Saturday and Sunday: 10:00 AM to 10:00 PM
 
 
 1. BRAND KEYWORDS
@@ -177,6 +179,9 @@ Jacuzzi spa near Anna Nagar East metro
 spa open now in Anna Nagar
 spa open on Sunday in Anna Nagar
 late evening spa in Anna Nagar
+spa open on Saturday in Anna Nagar
+weekend spa open till 10 PM in Anna Nagar
+morning massage from 10 AM in Anna Nagar
 
 
 8. BOOKING KEYWORDS
