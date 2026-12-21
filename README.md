@@ -31,14 +31,15 @@ Open `public/index.html` in a browser, or serve the `public` folder with any sta
 
 | What | Where |
 |---|---|
-| Phone and WhatsApp numbers | `phone` and `whatsapp` in `public/js/config.js` |
+| Phone and WhatsApp numbers | `phone`, `phoneAlt` and `whatsapp` in `public/js/config.js`. The number is also written in `public/index.html` |
 | Opening hours (24-hour time) | `opensAt` and `closesAt` in `public/js/config.js`. Leave them as `null` to hide the "open now" badge |
 | WhatsApp message | `whatsappMessage` in `public/js/config.js`. `{service}` is replaced with the chosen therapy |
-| Address, area, city, tagline | Search `public/index.html` for text in `[square brackets]` |
+| Tagline and other missing text | Search `public/index.html` for text in `[square brackets]` |
+| Address | Search `public/index.html` for `T-Block` |
 | Reviews | Search `public/index.html` for `Guest review` |
 | Therapy details (the "View details" pop-ups) | Search `public/index.html` for `data-details-dialog`. Each therapy has its own pop-up text. Review the wording with the spa |
 | Photos | Replace the files in `public/assets/images/` with the spa's own photos. Keep the same file names and make them square (1:1), at least 800 × 800. Update the `alt` text in `public/index.html` to match |
-| Map | Replace the `Location map` block in `public/index.html` |
+| Map | `public/assets/images/map.svg`, drawn from OpenStreetMap data. The pin and the Google Maps link behind the map come from the location the spa shared. Keep the OpenStreetMap credit under the map |
 | Colours and fonts | Top of `public/css/styles.css` |
 
 The hero, gallery, Couple Massage, Balinese and massage session photos are the spa's own. The other therapy and session photos are free stock images used as stand-ins.

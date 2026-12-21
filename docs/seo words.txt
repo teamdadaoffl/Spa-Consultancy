@@ -1,17 +1,26 @@
 SEO WORDS - JAPANESE ASIAN SPA
 ==============================
-Status: v5. The spa's room photos added, with room keywords. Bamboo and Potli massage added. Spa name, real therapy list, session lengths and memberships. The "nearby areas" block was removed from the website, so the nearby-area keywords are gone too.
+Status: v6. Real address and phone numbers added. Area is Anna Nagar, city is Chennai.
 
-Still to replace:  [City]  [Area]  [Landmark]
+The landmark used below, Anna Nagar East metro, comes from the map location.
 Still to add later: prices (section 9) and opening hours.
 Do not publish this file. It is a working note and lives outside the public folder.
+
+
+NAME, ADDRESS, PHONE (write these exactly the same on the website, Google and directories)
+----------------------------------------------------------------------------------------
+Japanese Asian Spa
+4th Floor, T-Block No. 90, 1st Street, 5th Main Road, Anna Nagar, Chennai 600040
++91 90478 99499
++91 89256 87999
+Google Maps: https://maps.app.goo.gl/TNostsjyat9kBs9Q8
 
 
 1. BRAND KEYWORDS
 -----------------
 Japanese Asian Spa
-Japanese Asian Spa [City]
-Japanese Asian Spa [Area]
+Japanese Asian Spa Chennai
+Japanese Asian Spa Anna Nagar
 Japanese Asian Spa near me
 Japanese Asian Spa booking
 Japanese Asian Spa WhatsApp
@@ -20,111 +29,120 @@ Japanese Asian Spa contact number
 
 2. MAIN KEYWORDS (home page)
 ----------------------------
-spa in [City]
-spa in [Area]
+spa in Chennai
+spa in Anna Nagar
 spa near me
-massage spa in [Area]
-massage centre in [City]
-body massage in [Area]
+massage spa in Anna Nagar
+massage centre in Chennai
+body massage in Anna Nagar
 full body massage near me
-spa and wellness centre in [City]
-day spa in [City]
-spa near [Landmark]
-luxury spa in [City]
-premium spa in [City]
+spa and wellness centre in Chennai
+day spa in Chennai
+spa near Anna Nagar East metro
+luxury spa in Chennai
+premium spa in Chennai
+
+Address keywords
+spa in Anna Nagar Chennai
+massage spa in Anna Nagar Chennai
+spa in Anna Nagar East
+massage spa in Anna Nagar East
+spa on 5th Main Road Anna Nagar
+massage near 5th Main Road Anna Nagar
+spa in Anna Nagar 600040
 
 Room keywords (from the room photos; confirm each feature with the spa before using)
-spa with private massage rooms in [City]
-private room massage in [Area]
-couple massage room in [Area]
-massage room with attached shower in [City]
-air conditioned spa in [Area]
+spa with private massage rooms in Chennai
+private room massage in Anna Nagar
+couple massage room in Anna Nagar
+massage room with attached shower in Chennai
+air conditioned spa in Anna Nagar
 
 
 3. THERAPY KEYWORDS (one set per therapy on the site)
 -----------------------------------------------------
 Deep Tissue Massage
-  deep tissue massage in [City]
+  deep tissue massage in Chennai
   deep tissue massage near me
-  deep tissue massage in [Area]
+  deep tissue massage in Anna Nagar
   deep tissue massage for tight muscles
   deep tissue massage for back and shoulders
 
 Swedish Massage
-  Swedish massage in [City]
+  Swedish massage in Chennai
   Swedish massage near me
-  Swedish massage in [Area]
+  Swedish massage in Anna Nagar
   relaxing Swedish massage
 
 Aroma Massage
-  aroma massage in [City]
+  aroma massage in Chennai
   aromatherapy massage near me
-  aroma oil massage in [Area]
+  aroma oil massage in Anna Nagar
   aromatherapy massage for relaxation
 
 Balinese Massage
-  Balinese massage in [City]
+  Balinese massage in Chennai
   Balinese massage near me
-  Balinese massage in [Area]
+  Balinese massage in Anna Nagar
   traditional Balinese massage
 
 Thai Massage
-  Thai massage in [City]
+  Thai massage in Chennai
   Thai massage near me
   Thai dry massage
   Thai oil massage
   Thai stretching massage
 
 Bamboo Massage
-  bamboo massage in [City]
+  bamboo massage in Chennai
   bamboo massage near me
-  bamboo massage in [Area]
+  bamboo massage in Anna Nagar
   bamboo stick massage
   warm bamboo therapy
 
 Potli Massage
-  potli massage in [City]
+  potli massage in Chennai
   potli massage near me
-  potli massage in [Area]
+  potli massage in Anna Nagar
   herbal potli massage
   herbal pouch massage
   herbal compress massage
 
 Couple Massage
-  couple massage in [City]
+  couple massage in Chennai
   couple massage near me
-  couple spa in [Area]
+  couple spa in Anna Nagar
   couples massage for two
-  romantic spa date in [City]
-  anniversary spa in [City]
+  romantic spa date in Chennai
+  anniversary spa in Chennai
 
 Hammam Bath
-  Hammam bath in [City]
+  Hammam bath in Chennai
   Hammam near me
-  Turkish Hammam in [City]
-  Hammam spa in [Area]
+  Turkish Hammam in Chennai
+  Hammam spa in Anna Nagar
   Hammam bath and scrub
 
 Body Scrub and Gel Cream
-  body scrub in [City]
+  body scrub in Chennai
   body scrub near me
-  body scrub spa in [Area]
+  body scrub spa in Anna Nagar
   body exfoliation treatment
   gel cream body treatment
 
 Jacuzzi Spa
-  Jacuzzi spa in [City]
+  Jacuzzi spa in Chennai
   Jacuzzi spa near me
-  spa with Jacuzzi in [Area]
+  spa with Jacuzzi in Anna Nagar
   Jacuzzi session booking
   warm water Jacuzzi spa
 
 
 4. SESSION LENGTH KEYWORDS
 --------------------------
-60 minute massage in [City]
-75 minute massage in [City]
-90 minute massage in [City]
+60 minute massage in Chennai
+75 minute massage in Chennai
+90 minute massage in Chennai
 90 minute Jacuzzi session
 120 minute Jacuzzi session
 90 minute Hammam bath
@@ -134,52 +152,52 @@ long massage session near me
 
 5. DRY, OIL AND CREAM MASSAGE KEYWORDS
 --------------------------------------
-dry massage in [City]
+dry massage in Chennai
 oil massage near me
-cream massage in [Area]
+cream massage in Anna Nagar
 dry or oil massage options
 
 
 6. MEMBERSHIP KEYWORDS
 ----------------------
-spa membership in [City]
+spa membership in Chennai
 massage membership near me
-spa membership plans in [Area]
+spa membership plans in Anna Nagar
 monthly massage membership
 regular massage plan
 
 
 7. LOCAL KEYWORDS
 -----------------
-spa near [Landmark]
-massage near [Landmark]
-couple massage near [Landmark]
-Hammam near [Landmark]
-Jacuzzi spa near [Landmark]
-spa open now in [Area]
-spa open on Sunday in [Area]
-late evening spa in [Area]
+spa near Anna Nagar East metro
+massage near Anna Nagar East metro
+couple massage near Anna Nagar East metro
+Hammam near Anna Nagar East metro
+Jacuzzi spa near Anna Nagar East metro
+spa open now in Anna Nagar
+spa open on Sunday in Anna Nagar
+late evening spa in Anna Nagar
 
 
 8. BOOKING KEYWORDS
 -------------------
-book spa appointment in [City]
+book spa appointment in Chennai
 spa booking on WhatsApp
-call to book a massage in [Area]
+call to book a massage in Anna Nagar
 same day spa booking
 massage appointment near me
-book couple massage in [City]
+book couple massage in Chennai
 
 
 9. PRICE KEYWORDS (add to the site once prices are decided)
 -----------------------------------------------------------
-massage price in [City]
-spa price in [Area]
-spa packages in [City]
-Hammam price in [City]
-Jacuzzi spa price in [City]
-couple massage price in [City]
-affordable spa in [City]
+massage price in Chennai
+spa price in Anna Nagar
+spa packages in Chennai
+Hammam price in Chennai
+Jacuzzi spa price in Chennai
+couple massage price in Chennai
+affordable spa in Chennai
 membership price for massage
 
 
@@ -188,8 +206,8 @@ membership price for massage
 spa for relaxation
 spa for stress relief
 massage after a long work week
-self-care spa day in [City]
-weekend spa in [City]
+self-care spa day in Chennai
+weekend spa in Chennai
 spa gift for a couple
 massage for tired muscles
 
@@ -213,45 +231,45 @@ how do spa membership plans work
 12. PAGE TITLES AND DESCRIPTIONS (for the .com website)
 -------------------------------------------------------
 Home
-  Title: Japanese Asian Spa | Massage, Hammam and Jacuzzi in [Area], [City]
-  Description: Deep Tissue, Swedish, Aroma, Balinese, Bamboo and Potli massage, Thai therapy, Hammam and Jacuzzi at Japanese Asian Spa, [Area], [City]. Book by phone or WhatsApp.
+  Title: Japanese Asian Spa | Massage, Hammam and Jacuzzi in Anna Nagar, Chennai
+  Description: Deep Tissue, Swedish, Aroma, Balinese, Bamboo and Potli massage, Thai therapy, Hammam and Jacuzzi at Japanese Asian Spa, Anna Nagar, Chennai. Book by phone or WhatsApp.
 
 Massage (if a separate page is made)
-  Title: Body Massage in [City] | Japanese Asian Spa
-  Description: Deep Tissue, Swedish, Aroma, Balinese, Bamboo, Potli and Thai massage in 60, 75 and 90 minute sessions in [Area]. Call or WhatsApp to book.
+  Title: Body Massage in Chennai | Japanese Asian Spa
+  Description: Deep Tissue, Swedish, Aroma, Balinese, Bamboo, Potli and Thai massage in 60, 75 and 90 minute sessions in Anna Nagar. Call or WhatsApp to book.
 
 Hammam (if a separate page is made)
-  Title: Hammam Bath in [City] | Japanese Asian Spa
-  Description: A traditional Hammam bath in 90 or 120 minute sessions in [Area]. Call or WhatsApp to book.
+  Title: Hammam Bath in Chennai | Japanese Asian Spa
+  Description: A traditional Hammam bath in 90 or 120 minute sessions in Anna Nagar. Call or WhatsApp to book.
 
 Jacuzzi (if a separate page is made)
-  Title: Jacuzzi Spa in [City] | Japanese Asian Spa
-  Description: Warm-water Jacuzzi sessions of 90 or 120 minutes in [Area]. Call or WhatsApp to book.
+  Title: Jacuzzi Spa in Chennai | Japanese Asian Spa
+  Description: Warm-water Jacuzzi sessions of 90 or 120 minutes in Anna Nagar. Call or WhatsApp to book.
 
 Couples (if a separate page is made)
-  Title: Couple Massage in [City] | Japanese Asian Spa
-  Description: Unwind side by side with a couple massage at Japanese Asian Spa, [Area]. Reserve by phone or WhatsApp.
+  Title: Couple Massage in Chennai | Japanese Asian Spa
+  Description: Unwind side by side with a couple massage at Japanese Asian Spa, Anna Nagar. Reserve by phone or WhatsApp.
 
 Memberships (if a separate page is made)
-  Title: Spa Membership in [City] | Japanese Asian Spa
-  Description: Membership plans for regular guests at Japanese Asian Spa, [Area]. Ask us for the current options.
+  Title: Spa Membership in Chennai | Japanese Asian Spa
+  Description: Membership plans for regular guests at Japanese Asian Spa, Anna Nagar. Ask us for the current options.
 
 
 13. IMAGE ALT TEXT AND FILE NAMES
 ---------------------------------
 The hero, gallery, Couple Massage, Balinese and massage session photos are the spa's own. The other
 therapy and session photos are still free stock images. Alt text must describe what is really in the photo.
-Once the city is known, add it to the reception and room alt text.
+The hero and reception alt text on the site now name Anna Nagar.
 
 Japanese Asian Spa logo
-Reception area at Japanese Asian Spa, [Area]
-Massage room at Japanese Asian Spa in [City]
+Reception area at Japanese Asian Spa, Anna Nagar
+Massage room at Japanese Asian Spa in Chennai
 Hammam room at Japanese Asian Spa
-Jacuzzi at Japanese Asian Spa, [Area]
+Jacuzzi at Japanese Asian Spa, Anna Nagar
 Couple massage room at Japanese Asian Spa
-Private massage room with shower at Japanese Asian Spa, [Area]
+Private massage room with shower at Japanese Asian Spa, Anna Nagar
 Corridor with Buddha panel at Japanese Asian Spa
-Relaxation lounge at Japanese Asian Spa in [City]
+Relaxation lounge at Japanese Asian Spa in Chennai
 
 
 14. HOW TO USE THESE
@@ -269,4 +287,4 @@ Relaxation lounge at Japanese Asian Spa in [City]
 - Removed from v1 because they are not on the spa's list: hot stone, foot reflexology, steam bath,
   body polishing, VVIP and international therapies.
 - These words are picked for relevance. They have not been checked for search volume. Check them in
-  Google Keyword Planner once the city and area are known.
+  Google Keyword Planner for Anna Nagar and Chennai.

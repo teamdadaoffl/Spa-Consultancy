@@ -43,22 +43,26 @@
   };
   dialogs.forEach((item) => item.addEventListener("close", syncLock));
   const callLink = $("[data-call]");
+  const altLink = $("[data-call-alt]");
   const chatLink = $("[data-whatsapp]");
 
   const digits = (value) => String(value || "").replace(/\D/g, "");
   const isNumber = (value) => /^\d{8,15}$/.test(value);
   const phone = digits(config.phone);
+  const phoneAlt = digits(config.phoneAlt);
   const whatsapp = digits(config.whatsapp);
 
   if (isNumber(phone)) setText("[data-phone-text]", String(config.phone));
-  $("[data-placeholder-note]").hidden = !/0{8}/.test(`${phone} ${whatsapp}`);
+  if (isNumber(phoneAlt)) setText("[data-phone-alt-text]", String(config.phoneAlt));
 
   const openBooking = (service) => {
     const message = String(config.whatsappMessage || "").replace("{service}", service ? ` for ${service}` : "");
 
     callLink.hidden = !isNumber(phone);
+    altLink.hidden = !isNumber(phoneAlt);
     chatLink.hidden = !isNumber(whatsapp);
     if (isNumber(phone)) callLink.href = `tel:+${phone}`;
+    if (isNumber(phoneAlt)) altLink.href = `tel:+${phoneAlt}`;
     if (isNumber(whatsapp)) chatLink.href = `https://wa.me/${whatsapp}?text=${encodeURIComponent(message)}`;
 
     setText("[data-booking-service]", service ? `For ${service}. How would you like to reach us?` : "How would you like to reach us?");
