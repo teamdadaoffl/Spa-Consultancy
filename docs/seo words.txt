@@ -1,6 +1,6 @@
 SEO WORDS - JAPANESE ASIAN SPA
 ==============================
-Status: v3. Spa name, real therapy list, session lengths and memberships. The "nearby areas" block was removed from the website, so the nearby-area keywords are gone too.
+Status: v5. The spa's room photos added, with room keywords. Bamboo and Potli massage added. Spa name, real therapy list, session lengths and memberships. The "nearby areas" block was removed from the website, so the nearby-area keywords are gone too.
 
 Still to replace:  [City]  [Area]  [Landmark]
 Still to add later: prices (section 9) and opening hours.
@@ -32,6 +32,13 @@ day spa in [City]
 spa near [Landmark]
 luxury spa in [City]
 premium spa in [City]
+
+Room keywords (from the room photos; confirm each feature with the spa before using)
+spa with private massage rooms in [City]
+private room massage in [Area]
+couple massage room in [Area]
+massage room with attached shower in [City]
+air conditioned spa in [Area]
 
 
 3. THERAPY KEYWORDS (one set per therapy on the site)
@@ -67,6 +74,21 @@ Thai Massage
   Thai dry massage
   Thai oil massage
   Thai stretching massage
+
+Bamboo Massage
+  bamboo massage in [City]
+  bamboo massage near me
+  bamboo massage in [Area]
+  bamboo stick massage
+  warm bamboo therapy
+
+Potli Massage
+  potli massage in [City]
+  potli massage near me
+  potli massage in [Area]
+  herbal potli massage
+  herbal pouch massage
+  herbal compress massage
 
 Couple Massage
   couple massage in [City]
@@ -181,6 +203,8 @@ how long should a Jacuzzi session be
 what is Balinese massage
 what is Thai dry massage
 what is aroma massage
+what is potli massage
+what happens in a bamboo massage
 is a couple massage worth it
 should I book a spa in advance
 how do spa membership plans work
@@ -190,11 +214,11 @@ how do spa membership plans work
 -------------------------------------------------------
 Home
   Title: Japanese Asian Spa | Massage, Hammam and Jacuzzi in [Area], [City]
-  Description: Deep Tissue, Swedish, Aroma and Balinese massage, Thai therapy, Hammam and Jacuzzi at Japanese Asian Spa, [Area], [City]. Book by phone or WhatsApp.
+  Description: Deep Tissue, Swedish, Aroma, Balinese, Bamboo and Potli massage, Thai therapy, Hammam and Jacuzzi at Japanese Asian Spa, [Area], [City]. Book by phone or WhatsApp.
 
 Massage (if a separate page is made)
   Title: Body Massage in [City] | Japanese Asian Spa
-  Description: Deep Tissue, Swedish, Aroma, Balinese and Thai massage in 60, 75 and 90 minute sessions in [Area]. Call or WhatsApp to book.
+  Description: Deep Tissue, Swedish, Aroma, Balinese, Bamboo, Potli and Thai massage in 60, 75 and 90 minute sessions in [Area]. Call or WhatsApp to book.
 
 Hammam (if a separate page is made)
   Title: Hammam Bath in [City] | Japanese Asian Spa
@@ -215,8 +239,9 @@ Memberships (if a separate page is made)
 
 13. IMAGE ALT TEXT AND FILE NAMES
 ---------------------------------
-The current photos are free stock images. When the spa's own photos replace them, describe what
-is really in the photo and keep the file name descriptive (for example hammam-room.jpg).
+The hero, gallery, Couple Massage, Balinese and massage session photos are the spa's own. The other
+therapy and session photos are still free stock images. Alt text must describe what is really in the photo.
+Once the city is known, add it to the reception and room alt text.
 
 Japanese Asian Spa logo
 Reception area at Japanese Asian Spa, [Area]
@@ -224,6 +249,8 @@ Massage room at Japanese Asian Spa in [City]
 Hammam room at Japanese Asian Spa
 Jacuzzi at Japanese Asian Spa, [Area]
 Couple massage room at Japanese Asian Spa
+Private massage room with shower at Japanese Asian Spa, [Area]
+Corridor with Buddha panel at Japanese Asian Spa
 Relaxation lounge at Japanese Asian Spa in [City]
 
 

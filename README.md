@@ -41,7 +41,7 @@ Open `public/index.html` in a browser, or serve the `public` folder with any sta
 | Map | Replace the `Location map` block in `public/index.html` |
 | Colours and fonts | Top of `public/css/styles.css` |
 
-The photos in the project are free stock images used as stand-ins. Replace them with the spa's own photos before launch.
+The hero, gallery, Couple Massage, Balinese and massage session photos are the spa's own. The other therapy and session photos are free stock images used as stand-ins.
 
 Prices are not shown yet.
 
