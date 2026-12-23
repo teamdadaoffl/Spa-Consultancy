@@ -110,6 +110,10 @@ dialog:not([open]) { display: none; }
 .brand-mark { width: auto; height: 44px; }
 .brand-name { font-family: var(--display); font-size: 1.7rem; line-height: .95; white-space: nowrap; margin: 0; }
 .brand-name span { display: block; }
+.brand-text { display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; }
+.brand-tagline { display: none; align-items: center; font-family: var(--sans); font-size: .62rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; color: var(--accent-soft); white-space: nowrap; }
+.brand-tagline span { display: flex; align-items: center; }
+.brand-tagline span:not(:last-child)::after { content: ""; width: 3px; height: 3px; border-radius: 50%; background: currentColor; margin: 0 .9em; }
 .site-nav { display: flex; gap: 1.7rem; }
 .site-nav a { text-decoration: none; font-size: .78rem; letter-spacing: .14em; text-transform: uppercase; padding: .5rem 0; border-bottom: 1px solid transparent; }
 .menu-toggle { display: none; width: 46px; height: 46px; background: none; border: 1px solid var(--line-light); border-radius: 999px; }
@@ -315,6 +319,7 @@ dialog:not([open]) { display: none; }
 .footer-brand { margin-bottom: .9rem; }
 .footer-brand .brand-mark { height: 54px; }
 .footer-brand .brand-name { font-size: 2.2rem; }
+.footer-brand .brand-tagline { display: flex; flex-wrap: wrap; row-gap: .2rem; padding: .6rem 0; border-block: 1px solid var(--line-light); }
 .site-footer h2 { font-family: var(--sans); font-size: .7rem; font-weight: 600; letter-spacing: .22em; text-transform: uppercase; color: var(--accent-soft); margin-bottom: 1.2rem; }
 .site-footer li { margin-bottom: .45rem; }
 .site-footer a { text-decoration: none; }
@@ -360,6 +365,10 @@ dialog:not([open]) { display: none; }
 .can-reveal [data-reveal] { opacity: 0; transform: translateY(22px); transition: opacity .7s ease, transform .7s ease; }
 .can-reveal [data-reveal].is-visible { opacity: 1; transform: none; }
 
+@media (min-width: 1240px) {
+  .brand-tagline { display: flex; }
+}
+
 @media (max-width: 1080px) {
   .header-inner { gap: 1rem; }
   .menu-toggle { display: block; }
@@ -404,6 +413,7 @@ dialog:not([open]) { display: none; }
   .brand-mark { height: 36px; }
   .footer-brand .brand-name { font-size: 1.8rem; }
   .footer-brand .brand-mark { height: 44px; }
+  .footer-brand .brand-tagline { font-size: .56rem; letter-spacing: .12em; }
   .hero-note { border-left: 0; padding-left: 0; }
   .hero-stats { flex-wrap: nowrap; gap: 1rem; justify-content: space-between; }
   .hero-stats strong { font-size: 1.5rem; }
