@@ -303,8 +303,9 @@ Wine massage at Japanese Asian Spa, Anna Nagar
 --------------------
 - One main keyword per page: in the title, the main heading and the first paragraph.
 - Use the others naturally in sub-headings and text. Repeating them unnaturally hurts ranking.
-- Each therapy has a "View details" pop-up with its own text in index.html. Work the matching
-  therapy keywords from section 2 into that text, so every therapy has its own keyword-rich copy.
+- Each therapy has a "View details" pop-up with its own text in index.html. The matching therapy keywords
+  (name, Anna Nagar, Chennai and the style words) were worked into every pop-up intro on 2026-12-24, and the
+  FAQ gained Deep Tissue vs Swedish, Hammam, hot stone and potli questions. Review the wording with the spa.
 - Google ignores the "keywords" meta tag, so these belong in visible text and titles.
 - Keep the spa name, address and phone identical on the website, Google Business Profile and directories.
 - Use words like "best", "certified" and ratings only when they are true and can be shown.
