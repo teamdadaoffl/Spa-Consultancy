@@ -1,6 +1,6 @@
 SEO WORDS - JAPANESE ASIAN SPA
 ==============================
-Status: v7. Opening hours, address and phone numbers added. Area is Anna Nagar, city is Chennai.
+Status: v8. Hot Stone and Wine massage added. Opening hours, address and phone numbers are in. Area is Anna Nagar, city is Chennai.
 
 The landmark used below, Anna Nagar East metro, comes from the map location.
 Still to add later: prices (section 9).
@@ -111,6 +111,21 @@ Potli Massage
   herbal potli massage
   herbal pouch massage
   herbal compress massage
+
+Hot Stone Massage
+  hot stone massage in Chennai
+  hot stone massage near me
+  hot stone massage in Anna Nagar
+  hot stone therapy
+  warm stone massage
+  basalt stone massage
+
+Wine Massage
+  wine massage in Chennai
+  wine massage near me
+  wine massage in Anna Nagar
+  red wine massage
+  wine oil massage
 
 Couple Massage
   couple massage in Chennai
@@ -229,6 +244,8 @@ what is Balinese massage
 what is Thai dry massage
 what is aroma massage
 what is potli massage
+what happens in a hot stone massage
+what is wine massage
 what happens in a bamboo massage
 is a couple massage worth it
 should I book a spa in advance
@@ -239,11 +256,11 @@ how do spa membership plans work
 -------------------------------------------------------
 Home
   Title: Japanese Asian Spa | Massage, Hammam and Jacuzzi in Anna Nagar, Chennai
-  Description: Deep Tissue, Swedish, Aroma, Balinese, Bamboo and Potli massage, Thai therapy, Hammam and Jacuzzi at Japanese Asian Spa, Anna Nagar, Chennai. Book by phone or WhatsApp.
+  Description: Deep Tissue, Swedish, Aroma, Balinese, Bamboo, Potli, Hot Stone and Wine massage, Thai therapy, Hammam and Jacuzzi at Japanese Asian Spa, Anna Nagar, Chennai. Book by phone or WhatsApp.
 
 Massage (if a separate page is made)
   Title: Body Massage in Chennai | Japanese Asian Spa
-  Description: Deep Tissue, Swedish, Aroma, Balinese, Bamboo, Potli and Thai massage in 60, 75 and 90 minute sessions in Anna Nagar. Call or WhatsApp to book.
+  Description: Deep Tissue, Swedish, Aroma, Balinese, Bamboo, Potli, Hot Stone, Wine and Thai massage in 60, 75 and 90 minute sessions in Anna Nagar. Call or WhatsApp to book.
 
 Hammam (if a separate page is made)
   Title: Hammam Bath in Chennai | Japanese Asian Spa
@@ -277,6 +294,8 @@ Couple massage room at Japanese Asian Spa
 Private massage room with shower at Japanese Asian Spa, Anna Nagar
 Corridor with Buddha panel at Japanese Asian Spa
 Relaxation lounge at Japanese Asian Spa in Chennai
+Hot stone massage at Japanese Asian Spa, Anna Nagar
+Wine massage at Japanese Asian Spa, Anna Nagar
 
 
 14. HOW TO USE THESE
@@ -291,7 +310,7 @@ Relaxation lounge at Japanese Asian Spa in Chennai
 - Do not add health-cure claims.
 - Adult-oriented search terms are left out on purpose: they bring the wrong visitors and can get
   listings and ads restricted.
-- Removed from v1 because they are not on the spa's list: hot stone, foot reflexology, steam bath,
-  body polishing, VVIP and international therapies.
+- Removed from v1 because they are not on the spa's list: foot reflexology, steam bath, body polishing,
+  VVIP and international therapies. Hot stone and wine massage were added to the list on 2026-12-24.
 - These words are picked for relevance. They have not been checked for search volume. Check them in
   Google Keyword Planner for Anna Nagar and Chennai.

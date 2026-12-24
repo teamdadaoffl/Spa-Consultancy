@@ -22,7 +22,9 @@ on the live site.
 | `therapies/thai.jpg` | 4599425 |
 | `therapies/bamboo.jpg` | 6629538 |
 | `therapies/potli.jpg` | 7239303 |
-| `therapies/hammam.jpg` | 7598373 |
+| `therapies/hot-stone.jpg` | 36593691 |
+| `therapies/wine.jpg` | 10006591 |
+| `therapies/hammam.jpg` | 33852650 |
 | `therapies/body-scrub.jpg` | 6634660 |
 | `therapies/jacuzzi.jpg` | 27669650 |
 | `sessions/jacuzzi.jpg` | 8844603 |
