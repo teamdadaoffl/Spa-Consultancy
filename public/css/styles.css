@@ -82,7 +82,6 @@ dialog:not([open]) { display: none; }
 .accent { display: block; font-family: var(--display); font-style: normal; color: var(--accent-soft); }
 
 .icon { width: 1.25rem; height: 1.25rem; flex: none; fill: none; stroke: currentColor; stroke-width: 1.4; stroke-linecap: round; stroke-linejoin: round; }
-.icon-solid { fill: currentColor; stroke: none; }
 .icon-lg { width: 2.6rem; height: 2.6rem; stroke-width: 1; }
 
 .btn {
@@ -248,21 +247,9 @@ dialog:not([open]) { display: none; }
 .carousel li:nth-child(even) { padding-top: 3rem; }
 .carousel figcaption { font-family: var(--serif-italic); font-style: italic; font-size: 1.15rem; padding-top: .9rem; }
 
-.reviews { padding-bottom: clamp(11rem, 18vw, 15rem); overflow: hidden; }
-.score { font-family: var(--serif); font-size: 5.5rem; line-height: 1; margin-bottom: .3rem; }
-.section-head .score { color: var(--ink); }
-.stars { display: flex; justify-content: center; gap: .3rem; color: var(--accent); margin-bottom: 1.5rem; }
-.review-grid { position: relative; z-index: 1; display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.6rem; }
-.review-grid li { background: var(--card); border-radius: var(--radius); padding: 2.2rem; box-shadow: 0 18px 40px rgba(var(--ink-rgb), .1); }
-.review-grid blockquote::before { content: "\201C"; display: block; font-family: var(--serif); font-size: 3.5rem; line-height: .8; color: var(--accent); }
-.review-grid blockquote p { font-family: var(--serif); font-size: 1.18rem; line-height: 1.6; }
-.review-grid footer { font-size: .7rem; letter-spacing: .16em; text-transform: uppercase; color: var(--muted); }
-.dunes { position: absolute; left: 0; bottom: -1px; width: 100%; height: clamp(120px, 18vw, 240px); }
-.dunes .d1 { fill: var(--accent); fill-opacity: .2; }
-.dunes .d2 { fill: var(--accent); fill-opacity: .36; }
-.dunes .d3 { fill: var(--paper); }
 
 .steps-section { isolation: isolate; }
+#gallery + .steps-section { padding-top: 0; }
 .steps-section::before {
   content: ""; position: absolute; inset: 0; z-index: -1; pointer-events: none;
   background: radial-gradient(rgba(var(--ink-rgb), .28) 1.2px, transparent 1.8px) 0 0 / 24px 24px;
@@ -395,7 +382,7 @@ dialog:not([open]) { display: none; }
   .details-box { grid-template-columns: 1fr; gap: 1.4rem; padding: 1rem; }
   .details-media { position: static; }
   .details-body { padding: 0 .4rem .6rem; }
-  .review-grid, .steps, .callouts { grid-template-columns: 1fr; }
+  .steps, .callouts { grid-template-columns: 1fr; }
   .steps::before { display: none; }
   .footer-grid { grid-template-columns: 1fr 1fr; }
 

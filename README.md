@@ -34,9 +34,8 @@ Open `public/index.html` in a browser, or serve the `public` folder with any sta
 | Phone and WhatsApp numbers | `phone`, `phoneAlt` and `whatsapp` in `public/js/config.js`. The number is also written in `public/index.html` |
 | Opening hours (24-hour time) | `opensAt`, `closesAt` and `weekendClosesAt` (Saturday and Sunday) in `public/js/config.js` drive the "open now" badge. The hours are also written in `public/index.html` |
 | WhatsApp message | `whatsappMessage` in `public/js/config.js`. `{service}` is replaced with the chosen therapy |
-| Other missing text | Search `public/index.html` for text in `[square brackets]` |
 | Address | Search `public/index.html` for `T-Block` |
-| Reviews | Search `public/index.html` for `Guest review` |
+| Reviews | There is no reviews section yet, so no placeholder text shows. When real reviews are ready, restore the section from the earlier version of `public/index.html` (`git show 87e62e7:public/index.html`) and fill it with real guest quotes |
 | Therapy details (the "View details" pop-ups) | Search `public/index.html` for `data-details-dialog`. Each therapy has its own pop-up text. Review the wording with the spa |
 | Photos | Replace the files in `public/assets/images/` with the spa's own photos. Keep the same file names and make them square (1:1), at least 800 × 800. Update the `alt` text in `public/index.html` to match |
 | Map | The Google Maps frame and links in the `visit` section of `public/index.html`. The pin is set by the coordinates in those addresses |
