@@ -48,6 +48,7 @@ Prices are not shown yet.
 
 ## Publishing
 
+- The site is live at https://www.japaneseasianspa.com. The address without `www` and the old `spa-consultancy.vercel.app` address redirect to it. If the domain ever changes, update the canonical, `og:url`, `og:image` and structured data in `public/index.html`, `public/robots.txt`, `public/sitemap.xml` and the redirect in `vercel.json`.
 - Publish the `public` folder on a host with HTTPS. Set the publish or output folder to `public`.
 - Security headers are included for Netlify and Cloudflare Pages (`_headers`), Vercel (`vercel.json`) and Apache (`.htaccess`).
 - The security policy blocks anything loaded from another site, except the Google Maps frame in the Visit section. That frame is from Google and may set cookies. If you add analytics or fonts from another service, the policy must allow them too.

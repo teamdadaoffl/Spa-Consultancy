@@ -1,5 +1,13 @@
 {
   "outputDirectory": "public",
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "has": [{ "type": "host", "value": "spa-consultancy.vercel.app" }],
+      "destination": "https://www.japaneseasianspa.com/$1",
+      "permanent": true
+    }
+  ],
   "headers": [
     {
       "source": "/(.*)",
